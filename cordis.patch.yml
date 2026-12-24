@@ -1,0 +1,4 @@
+- insert:
+    - id: fatfish-tank
+      name: '@local/dsh-fatfish-tank'
+      config: {}
