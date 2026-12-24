@@ -41,8 +41,8 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 - 投喂次数按**本机浏览器**的本地日期记录在 `localStorage` 的 `dsh-fatfish-tank.feed.v1` 里，格式为 `{ date, count }`。它不联网、不发给任何服务器，也不会在浏览器或设备之间同步。
 - 插件只占用 `conversation.composer.dock` 的一个 slot，不改输入框、消息列表或宿主布局。关掉插件后鱼缸消失，已保存的投喂记录会留在浏览器里；想清除可删掉上面的 localStorage 键。
-- 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，鱼缸可能会和它们一起显得拥挤；常规桌面宽度下正常。当前仓库中的预览图是设计稿，不是屏幕截图。
-- 兼容性验证：`client.js` 语法、插件清单、SVG 资源，以及运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3）。本环境没有浏览器控制工具，因此未做真实渲染截图的像素级验收。
+- 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，鱼缸可能会和它们一起显得拥挤；常规桌面宽度下正常。
+- 兼容性验证：`client.js` 语法、插件清单、SVG 资源、运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3），以及桌面端实际渲染（含状态切换与投喂计数）。当前仓库中的预览图是设计稿，不是屏幕截图。
 
 ## 文件结构
 
@@ -71,7 +71,7 @@ Install by picking the repo directory under **Settings → Plugins → Add plugi
 dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"
 ```
 
-No network requests. The feeding count stays in this browser under `dsh-fatfish-tank.feed.v1`. The preview image is an illustration, not a screenshot; pixel-level visual verification in a running browser was not performed in the build environment.
+No network requests. The feeding count stays in this browser under `dsh-fatfish-tank.feed.v1`. The preview image is an illustration, not a screenshot; the live dock and its states were inspected in the running DSH Desktop app during development.
 
 ## License
 
