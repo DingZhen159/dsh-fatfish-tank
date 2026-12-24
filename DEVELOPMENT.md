@@ -1,7 +1,7 @@
 # 开发与兼容性说明
 
 > 面向维护者在当前 DSH 环境中安装、调试、更新本插件时的记录。
-> 当前运行时代码版本：`1.8.0`（2026-12-24）。
+> 当前运行时代码版本：`1.8.1`（2026-12-24）；插件显示名「大肥鱼小窝 / Dafeiyu Nook」，技术包名与仓库名仍为 `dsh-fatfish-tank`。
 
 English summary: this document records the development environment, the failures observed while building and publishing, and the known compatibility limits of `dsh-fatfish-tank`. It is not an end-user install guide.
 

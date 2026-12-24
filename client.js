@@ -1,5 +1,5 @@
 /**
- * 大肥鱼鱼缸 — a chubby blue-haired "Fat Fish" living in the composer dock.
+ * 大肥鱼小窝 — a chubby blue-haired "Fat Fish" living in the composer dock.
  * Front sprite: RYANFFY/deepseek-dafeiyu-pet (character Dafeiyu CC BY-NC-SA 4.0);
  * see THIRD_PARTY_NOTICES.md.
  *

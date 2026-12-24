@@ -1,10 +1,10 @@
-# 大肥鱼鱼缸 · dsh-fatfish-tank
+# 大肥鱼小窝 · dsh-fatfish-tank
 
 > 给 DeepSeek Harness 的输入框下方养一条会看会话脸色的蓝色大肥鱼。
 
 ![大肥鱼预览（无外框）](docs/preview.svg)
 
-`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」，**没有外框，直接悬浮**。立绘使用社区开源桌宠 [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) 的正面图：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上有小蓝鲸。角色「大肥鱼 / 鲸鱼娘」是社区共创形象，按 CC BY-NC-SA 4.0 授权，不是 DeepSeek 官方素材（详见下方「素材与授权」）。它会跟着当前会话状态动，可以被戳、被投喂，还会记住今天的喂饭次数。
+`@local/dsh-fatfish-tank`（显示名 **大肥鱼小窝 / Dafeiyu Nook**；包名和仓库名保留旧标识以兼容已安装的环境）是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」，**没有外框，直接悬浮**。立绘使用社区开源桌宠 [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) 的正面图：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上有小蓝鲸。角色「大肥鱼 / 鲸鱼娘」是社区共创形象，按 CC BY-NC-SA 4.0 授权，不是 DeepSeek 官方素材（详见下方「素材与授权」）。它会跟着当前会话状态动，可以被戳、被投喂，还会记住今天的喂饭次数。
 
 ## 它做什么
 
@@ -46,7 +46,7 @@ Release 只附一个安装包和校验文件（最新版本见 [Releases](https:
 
 1. 下载本仓库（`Code` → `Download ZIP`）并解压，或用 git clone。
 2. 在 DSH 里打开 **设置 → 插件 → 添加插件**，选择解压出来的目录。
-3. 确认插件 **大肥鱼鱼缸** 已启用，然后打开任意会话，输入框下方就会出现大肥鱼。
+3. 确认插件 **大肥鱼小窝** 已启用，然后打开任意会话，输入框下方就会出现大肥鱼。
 
 ### 方式 C：用源码 tarball 地址安装（无需 git）
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.1 — 2026-12-24
+
+- 插件显示名改为 **大肥鱼小窝 / Dafeiyu Nook**（`locale` 的 `meta.title`、README、`client.js` 头部注释）；技术包名 `@local/dsh-fatfish-tank` 与仓库名 `dsh-fatfish-tank` 保持不变，避免破坏已安装环境。
+
 ## 1.8.0 — 2026-12-24
 
 - 状态机升级：读取 `completionUnread` / `completionFailed`；`running` 结束时给出收工/翻车反馈，未读失败显示 `error` 状态。
