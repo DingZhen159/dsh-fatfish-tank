@@ -27,16 +27,17 @@
 
 ### 方式 A：GitHub Release 安装包
 
-Release 附件里有三个文件（最新版本见 [Releases](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest)）：
+Release 只附一个安装包和校验文件（最新版本见 [Releases](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest)）：
 
-- `dsh-fatfish-tank-1.7.0.zip`：适合 GUI 安装。解压后得到 `dsh-fatfish-tank-1.7.0/` 目录，在 DSH 打开 **设置 → 插件 → 添加插件**，选择这个目录。
 - `dsh-fatfish-tank-1.7.0.tgz`：npm 包格式，可以直接用 CLI 从 URL 安装：
 
   ```powershell
   dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.7.0/dsh-fatfish-tank-1.7.0.tgz"
   ```
 
-- `SHA256SUMS.txt`：上面两个包的 SHA-256 校验值。
+- `SHA256SUMS.txt`：安装包的 SHA-256 校验值。
+
+想用 GUI 安装的话，用**方式 B**，或者下载 Release 页面里 GitHub 自动生成的 `Source code (zip)`；解压后在 **设置 → 插件 → 添加插件** 选择目录即可。GitHub 的 `Source code (zip/tar.gz)` 是每个 Release 自动附带的源码归档，所以不再另外上传一份 zip 安装包。
 
 ### 方式 B：本地源码目录安装
 
@@ -83,13 +84,15 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 - Click her to make her hop happily and get a random quip; **Feed** plays an eating-rice clip, increases today's count in `localStorage` and grows her a little.
 - Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
 
-Prebuilt archives for `v1.7.0` are attached to the [GitHub Release](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest): use the ZIP (extract it, then pick the directory under **Settings → Plugins → Add plugin**) or install the `.tgz` directly:
+The single install package for `v1.7.0`, `dsh-fatfish-tank-1.7.0.tgz`, is attached to the [GitHub Release](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest):
 
 ```powershell
 dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.7.0/dsh-fatfish-tank-1.7.0.tgz"
 ```
 
-The release also includes `SHA256SUMS.txt`. You can still install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the source CLI tarball:
+The release also includes `SHA256SUMS.txt`. For GUI installation, use the repository ZIP or the release's auto-generated `Source code (zip)`, extract it, then pick the directory under **Settings → Plugins → Add plugin**; this avoids keeping a second uploaded zip asset.
+
+You can still install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the source CLI tarball:
 
 ```powershell
 dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"

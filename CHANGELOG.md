@@ -3,7 +3,7 @@
 ## Unreleased (docs)
 
 - 新增 `DEVELOPMENT.md`（环境、已知报错、不兼容范围与验证记录）与 `CHANGELOG.md`；运行时无变化。
-- 1.7.0 的 GitHub Release 安装包：`dsh-fatfish-tank-1.7.0.zip`（GUI 解压选择目录）、`dsh-fatfish-tank-1.7.0.tgz`（CLI 直接从 URL 安装）与 `SHA256SUMS.txt`；README 增加下载说明。
+- 1.7.0 的 GitHub Release 安装包只保留 `dsh-fatfish-tank-1.7.0.tgz`（CLI 直接从 URL 安装）与 `SHA256SUMS.txt`；GUI 安装使用仓库 ZIP 或 Release 自动生成的 `Source code (zip)`，不再重复上传自定义 zip；README 同步说明。
 
 ## 1.7.0 — 2026-12-24
 
