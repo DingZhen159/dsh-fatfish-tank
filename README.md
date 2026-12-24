@@ -2,23 +2,23 @@
 
 > 给 DeepSeek Harness 的输入框下方养一条会看会话脸色的蓝色大肥鱼。
 
-![大肥鱼鱼缸预览](docs/preview.svg)
+![大肥鱼预览（无外框）](docs/preview.svg)
 
-`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」。立绘使用社区开源桌宠 [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) 的正面图：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上有小蓝鲸。角色「大肥鱼 / 鲸鱼娘」是社区共创形象，按 CC BY-NC-SA 4.0 授权，不是 DeepSeek 官方素材（详见下方「素材与授权」）。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的喂饭次数。
+`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」，**没有外框，直接悬浮**。立绘使用社区开源桌宠 [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) 的正面图：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上有小蓝鲸。角色「大肥鱼 / 鲸鱼娘」是社区共创形象，按 CC BY-NC-SA 4.0 授权，不是 DeepSeek 官方素材（详见下方「素材与授权」）。它会跟着当前会话状态动，可以被戳、被投喂，还会记住今天的喂饭次数。
 
 ## 它做什么
 
 - **跟着状态动**
-  - Agent 正在干活 → 在缸里敲代码（透明 WebM 动作），文字变成「大肥鱼在加班」
+  - Agent 正在干活 → 在输入框下方敲代码（透明 WebM 动作），文字变成「大肥鱼在加班」
   - 有交互等你回话 → 停在原地，文字变成「大肥鱼在等你」
   - 空闲 → 慢慢游动、摸鱼
 - **真动作**：点它会开心跳一下，点「投喂」会播放吃白饭动画；动作素材来自 [luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet) 的透明 WebM。
-- **可交互**：点鱼缸任意位置 → 爱心 + 开心跳 + 随机碎碎念；点「投喂」→ 吃白饭 + 今日投喂次数 +1，鱼稍微长胖一点。
+- **可交互**：点大肥鱼任意位置 → 爱心 + 开心跳 + 随机碎碎念；点「投喂」→ 吃白饭 + 今日投喂次数 +1，鱼稍微长胖一点。
 - **大肥鱼本鱼**：社区共创的深蓝长卷发、白围裙和蓝蝴蝶结的鲸鱼娘；摸一摸会冒出一句「我就是那条蓝色大肥鱼」之类的碎碎念。
 - **成长称号**：0–3 次「小肥鱼」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
 - **彩蛋**：连续快速戳 7 下（每次间隔小于约 1.3 秒）→ 金色传说。
 - **本地化与主题**：中文 / English；界面颜色全部走 `--dsw-alias-*` 主题 token，跟随明暗主题。
-- **可访问性**：整块鱼缸是一个按钮，有键盘焦点环；状态文字是 `role="status"` live region；支持 `prefers-reduced-motion`。
+- **可访问性**：整只大肥鱼所在的透明区域是一个按钮，有键盘焦点环；状态文字是 `role="status"` live region；支持 `prefers-reduced-motion`。
 
 ## 安装
 
@@ -28,7 +28,7 @@
 
 1. 下载本仓库（`Code` → `Download ZIP`）并解压，或用 git clone。
 2. 在 DSH 里打开 **设置 → 插件 → 添加插件**，选择解压出来的目录。
-3. 确认插件 **大肥鱼鱼缸** 已启用，然后打开任意会话，输入框下方就会出现鱼缸。
+3. 确认插件 **大肥鱼鱼缸** 已启用，然后打开任意会话，输入框下方就会出现大肥鱼。
 
 ### 方式 B：用 tarball 地址安装（无需 git）
 
@@ -41,15 +41,15 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 ## 说明
 
 - 投喂次数按**本机浏览器**的本地日期记录在 `localStorage` 的 `dsh-fatfish-tank.feed.v1` 里，格式为 `{ date, count }`。它不联网、不发给任何服务器，也不会在浏览器或设备之间同步。
-- 插件只占用 `conversation.composer.dock` 的一个 slot，不改输入框、消息列表或宿主布局。关掉插件后鱼缸消失，已保存的投喂记录会留在浏览器里；想清除可删掉上面的 localStorage 键。
-- 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，鱼缸可能会和它们一起显得拥挤；常规桌面宽度下正常。
+- 插件只占用 `conversation.composer.dock` 的一个 slot，不改输入框、消息列表或宿主布局。关掉插件后大肥鱼消失，已保存的投喂记录会留在浏览器里；想清除可删掉上面的 localStorage 键。
+- 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，大肥鱼可能会和它们一起显得拥挤；常规桌面宽度下正常。
 - 兼容性验证：`client.js` 语法、插件清单、图片资源、运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3），以及桌面端实际渲染（含状态切换与投喂计数）。当前仓库中的预览图是设计稿，不是屏幕截图。
 
 ## 文件结构
 
 ```text
 .
-├─ client.js            # 鱼缸 UI、状态映射、交互、localStorage 计数
+├─ client.js            # 大肥鱼 UI、状态映射、交互、localStorage 计数
 ├─ index.js             # Host 半个 bundle（空实现）
 ├─ cordis.patch.yml     # 插入 fatfish-tank 插件行
 ├─ locale/zh.json       # 插件管理器里的中文标题与说明
@@ -63,10 +63,10 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 ## English
 
-**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that puts a chubby Q-style "Fat Fish" (Dafeiyu) in the composer dock. The front sprite comes from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet): dark-blue wavy hair, a looped ahoge, a white frilled maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. Dafeiyu / whale-girl is a community-created character under CC BY-NC-SA 4.0, not official DeepSeek material.
+**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that puts a chubby Q-style "Fat Fish" (Dafeiyu) floating under the composer (no frame). The front sprite comes from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet): dark-blue wavy hair, a looped ahoge, a white frilled maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. Dafeiyu / whale-girl is a community-created character under CC BY-NC-SA 4.0, not official DeepSeek material.
 
-- While the agent works, she sits in the tank typing code (a transparent WebM clip); she pauses when the session is waiting on you and cruises when idle.
-- Click the tank to make her hop happily and get a random quip; **Feed** plays an eating-rice clip, increases today's count in `localStorage` and grows her a little.
+- While the agent works, she floats under the composer typing code (a transparent WebM clip); she pauses when the session is waiting on you and cruises when idle.
+- Click her to make her hop happily and get a random quip; **Feed** plays an eating-rice clip, increases today's count in `localStorage` and grows her a little.
 - Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
 
 Install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the CLI:

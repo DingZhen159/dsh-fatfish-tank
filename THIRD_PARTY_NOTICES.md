@@ -13,7 +13,7 @@
 - 社区参考图集：[TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl)
   （commit `1a47dcdbe33beb1da1b342024675cd1bc9620ed5`）。
 - 本插件对素材的修改：把正面立绘等比例缩放到 50px 高并内嵌为 `client.js` 里的 base64 PNG；
-  `icon.png` 为立绘头部裁切；`docs/preview.svg` 把立绘放进鱼缸场景。
+  `icon.png` 为立绘头部裁切；`docs/preview.svg` 把立绘放进无框预览插图。
   这些修改后的素材同样按 CC BY-NC-SA 4.0 共享。
 - 本插件不暗示上述项目、作者或 DeepSeek 的认可或背书；请勿将角色素材或本插件用于商业用途。
 
