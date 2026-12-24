@@ -1,0 +1,77 @@
+# 大肥鱼鱼缸 · dsh-fatfish-tank
+
+> 给 DeepSeek Harness 的输入框下方养一条会看会话脸色的鱼。
+
+![大肥鱼鱼缸预览](docs/preview.svg)
+
+`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只圆滚滚的大肥鱼。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的投喂次数。
+
+## 它做什么
+
+- **跟着状态动**
+  - Agent 正在干活 → 加速游动、冒更多泡泡，文字变成「大肥鱼在加班」
+  - 有交互等你回话 → 停在原地，文字变成「大肥鱼在等你」
+  - 空闲 → 慢悠悠摸鱼
+- **可交互**：点鱼缸任意位置 → 爱心 + 随机碎碎念；点「投喂」→ 今日投喂次数 +1，鱼稍微长胖一点。
+- **成长称号**：0–3 次「小鱼苗」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
+- **彩蛋**：连续快速戳 7 下（每次间隔小于约 1.3 秒）→ 金色传说。
+- **本地化与主题**：中文 / English；界面颜色全部走 `--dsw-alias-*` 主题 token，跟随明暗主题。
+- **可访问性**：整块鱼缸是一个按钮，有键盘焦点环；状态文字是 `role="status"` live region；支持 `prefers-reduced-motion`。
+
+## 安装
+
+需要 DeepSeek Harness Web / Desktop（带 Client slot 的版本；本插件在 `0.3.0-rc.2` 的 desktop profile 上验证过）。
+
+### 方式 A：本地目录安装
+
+1. 下载本仓库（`Code` → `Download ZIP`）并解压，或用 git clone。
+2. 在 DSH 里打开 **设置 → 插件 → 添加插件**，选择解压出来的目录。
+3. 确认插件 **大肥鱼鱼缸** 已启用，然后打开任意会话，输入框下方就会出现鱼缸。
+
+### 方式 B：用 tarball 地址安装（无需 git）
+
+```powershell
+dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"
+```
+
+把 `desktop` 换成你正在使用的 profile 名；Web 版通常是 `web`。如果本机把 `dsh` 装在固定路径，请改用那个 CLI 的完整路径。
+
+## 说明
+
+- 投喂次数按**本机浏览器**的本地日期记录在 `localStorage` 的 `dsh-fatfish-tank.feed.v1` 里，格式为 `{ date, count }`。它不联网、不发给任何服务器，也不会在浏览器或设备之间同步。
+- 插件只占用 `conversation.composer.dock` 的一个 slot，不改输入框、消息列表或宿主布局。关掉插件后鱼缸消失，已保存的投喂记录会留在浏览器里；想清除可删掉上面的 localStorage 键。
+- 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，鱼缸可能会和它们一起显得拥挤；常规桌面宽度下正常。当前仓库中的预览图是设计稿，不是屏幕截图。
+- 兼容性验证：`client.js` 语法、插件清单、SVG 资源，以及运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3）。本环境没有浏览器控制工具，因此未做真实渲染截图的像素级验收。
+
+## 文件结构
+
+```text
+.
+├─ client.js            # 鱼缸 UI、状态映射、交互、localStorage 计数
+├─ index.js             # Host 半个 bundle（空实现）
+├─ cordis.patch.yml     # 插入 fatfish-tank 插件行
+├─ locale/zh.json       # 插件管理器里的中文标题与说明
+├─ locale/en.json       # 英文标题与说明
+├─ docs/                # 详情页文档与 640×300 预览图
+└─ icon.svg             # 插件图标
+```
+
+## English
+
+**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that adds a chubby fish to the composer dock.
+
+- Speeds up and bubbles while the agent is working, pauses when the session is waiting on you, and cruises when idle.
+- Click the tank to pet the fish and get a random quip; **Feed** increases today's count in `localStorage` and grows the fish a little.
+- Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
+
+Install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the CLI:
+
+```powershell
+dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"
+```
+
+No network requests. The feeding count stays in this browser under `dsh-fatfish-tank.feed.v1`. The preview image is an illustration, not a screenshot; pixel-level visual verification in a running browser was not performed in the build environment.
+
+## License
+
+MIT © 2026 DingZhen159
