@@ -103,5 +103,6 @@ English summary: this document records the development environment, the failures
 3. 调用 `plugin_manager set_plugin`，target 用 `include:fatfish-tank`，确认返回 `application: applied`；刷新页面观察实际 UI。
 4. 需要随 GitHub 发布时：无 git 时可用 GitHub REST API（Git Data API）创建 blob/tree/commit 并更新 `refs/heads/main`；空仓库先创建初始 commit；完成后读取远端 tree 比对本地 blob SHA。
 5. 若修改素材或授权：同步更新 `THIRD_PARTY_NOTICES.md`、README 的素材与授权段，以及 `docs/preview.svg`/`icon.png`。
+6. 生成安装包：`.tgz` 使用 npm 包布局（根为 `package/`，`package.json` 在其内），`.zip` 顶层目录为 `dsh-fatfish-tank-<version>/`；把两个包和 `SHA256SUMS.txt` 作为 GitHub Release 附件上传。`.tgz` 可作为 `dsh plugin add` / `plugin_manager install_bundle` 的 tarball spec；`.zip` 只用于解压后选择目录。
 
 > 维护者注意：本机没有 git/gh；本文档不包含任何访问令牌。发布令牌应来自环境变量，不能写入仓库或提交历史。

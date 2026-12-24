@@ -25,13 +25,26 @@
 
 需要 DeepSeek Harness Web / Desktop（带 Client slot 的版本；本插件在 `0.3.0-rc.2` 的 desktop profile 上验证过）。
 
-### 方式 A：本地目录安装
+### 方式 A：GitHub Release 安装包
+
+Release 附件里有三个文件（最新版本见 [Releases](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest)）：
+
+- `dsh-fatfish-tank-1.7.0.zip`：适合 GUI 安装。解压后得到 `dsh-fatfish-tank-1.7.0/` 目录，在 DSH 打开 **设置 → 插件 → 添加插件**，选择这个目录。
+- `dsh-fatfish-tank-1.7.0.tgz`：npm 包格式，可以直接用 CLI 从 URL 安装：
+
+  ```powershell
+  dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.7.0/dsh-fatfish-tank-1.7.0.tgz"
+  ```
+
+- `SHA256SUMS.txt`：上面两个包的 SHA-256 校验值。
+
+### 方式 B：本地源码目录安装
 
 1. 下载本仓库（`Code` → `Download ZIP`）并解压，或用 git clone。
 2. 在 DSH 里打开 **设置 → 插件 → 添加插件**，选择解压出来的目录。
 3. 确认插件 **大肥鱼鱼缸** 已启用，然后打开任意会话，输入框下方就会出现大肥鱼。
 
-### 方式 B：用 tarball 地址安装（无需 git）
+### 方式 C：用源码 tarball 地址安装（无需 git）
 
 ```powershell
 dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"
@@ -70,7 +83,13 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 - Click her to make her hop happily and get a random quip; **Feed** plays an eating-rice clip, increases today's count in `localStorage` and grows her a little.
 - Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
 
-Install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the CLI:
+Prebuilt archives for `v1.7.0` are attached to the [GitHub Release](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest): use the ZIP (extract it, then pick the directory under **Settings → Plugins → Add plugin**) or install the `.tgz` directly:
+
+```powershell
+dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.7.0/dsh-fatfish-tank-1.7.0.tgz"
+```
+
+The release also includes `SHA256SUMS.txt`. You can still install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the source CLI tarball:
 
 ```powershell
 dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fatfish-tank/tar.gz/refs/heads/main"
