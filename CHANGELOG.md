@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.8.0 — 2026-12-24
+
+- 状态机升级：读取 `completionUnread` / `completionFailed`；`running` 结束时给出收工/翻车反馈，未读失败显示 `error` 状态。
+- 空闲 90 秒进入打盹：播一次 `sleepy_yawn.webm`（来自 luweiyabo/dsh-whale-pet），随后用 CSS 呼吸动画；点击/投喂/状态变化唤醒。
+- 右键菜单：安静 1 小时 / 取消安静、重置今日投喂；安静状态写入 `localStorage['dsh-fatfish-tank.quiet.v1']`，到点自动恢复，安静时停止所有动作。
+- 页面隐藏时暂停视频；挂载时用 `canPlayType` 检测透明 VP9 WebM，不支持时直接退回静态立绘（Safari 不再显示黑底视频）。
+- `client.js` 新增 `ACTION_YAWN` 内嵌动作；中英文案、README、DEVELOPMENT、THIRD_PARTY_NOTICES 同步更新。
+- GitHub Release 仍只上传 `dsh-fatfish-tank-1.8.0.tgz` 与 `SHA256SUMS.txt`，GUI 安装使用自动生成的源码 zip。
+
 ## Unreleased (docs)
 
 - 新增 `DEVELOPMENT.md`（环境、已知报错、不兼容范围与验证记录）与 `CHANGELOG.md`；运行时无变化。
