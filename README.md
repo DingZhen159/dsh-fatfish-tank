@@ -4,7 +4,7 @@
 
 ![大肥鱼鱼缸预览](docs/preview.svg)
 
-`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」。它是蓝发鲸鱼娘风格：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上还有一条小蓝鲸——原创 Q 版同人绘制，灵感来自 DeepSeek 社区梗「蓝色大肥鱼」，不是官方素材。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的喂饭次数。
+`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」。立绘使用社区开源桌宠 [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) 的正面图：深蓝长卷发、头顶卷卷的呆毛、白色荷叶边女仆头饰、两侧蓝色蝴蝶结、鲸鱼鳍耳和鲸尾，穿深蓝女仆装与白围裙，围裙上有小蓝鲸。角色「大肥鱼 / 鲸鱼娘」是社区共创形象，按 CC BY-NC-SA 4.0 授权，不是 DeepSeek 官方素材（详见下方「素材与授权」）。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的喂饭次数。
 
 ## 它做什么
 
@@ -13,7 +13,7 @@
   - 有交互等你回话 → 停在原地，文字变成「大肥鱼在等你」
   - 空闲 → 慢悠悠摸鱼
 - **可交互**：点鱼缸任意位置 → 爱心 + 随机碎碎念；点「投喂」→ 今日投喂次数 +1，鱼稍微长胖一点。
-- **大肥鱼本鱼**：深蓝长卷发、白围裙和蓝蝴蝶结的蓝色鲸鱼娘；摸一摸会冒出一句「我就是那条蓝色大肥鱼」之类的碎碎念。
+- **大肥鱼本鱼**：社区共创的深蓝长卷发、白围裙和蓝蝴蝶结的鲸鱼娘；摸一摸会冒出一句「我就是那条蓝色大肥鱼」之类的碎碎念。
 - **成长称号**：0–3 次「小肥鱼」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
 - **彩蛋**：连续快速戳 7 下（每次间隔小于约 1.3 秒）→ 金色传说。
 - **本地化与主题**：中文 / English；界面颜色全部走 `--dsw-alias-*` 主题 token，跟随明暗主题。
@@ -42,7 +42,7 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 - 投喂次数按**本机浏览器**的本地日期记录在 `localStorage` 的 `dsh-fatfish-tank.feed.v1` 里，格式为 `{ date, count }`。它不联网、不发给任何服务器，也不会在浏览器或设备之间同步。
 - 插件只占用 `conversation.composer.dock` 的一个 slot，不改输入框、消息列表或宿主布局。关掉插件后鱼缸消失，已保存的投喂记录会留在浏览器里；想清除可删掉上面的 localStorage 键。
 - 在极窄视口（约 390px）下，输入框下方原本就有多个状态胶囊，鱼缸可能会和它们一起显得拥挤；常规桌面宽度下正常。
-- 兼容性验证：`client.js` 语法、插件清单、SVG 资源、运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3），以及桌面端实际渲染（含状态切换与投喂计数）。当前仓库中的预览图是设计稿，不是屏幕截图。
+- 兼容性验证：`client.js` 语法、插件清单、图片资源、运行中 DSH 的 slot 注册（`fatfish-tank` active，order 3），以及桌面端实际渲染（含状态切换与投喂计数）。当前仓库中的预览图是设计稿，不是屏幕截图。
 
 ## 文件结构
 
@@ -54,12 +54,14 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 ├─ locale/zh.json       # 插件管理器里的中文标题与说明
 ├─ locale/en.json       # 英文标题与说明
 ├─ docs/                # 详情页文档与 640×300 预览图
-└─ icon.svg             # 插件图标
+├─ assets/              # dafeiyu-front.png：社区大肥鱼正面立绘
+├─ icon.png             # 插件图标（立绘头部裁切）
+└─ THIRD_PARTY_NOTICES.md # 素材来源与授权
 ```
 
 ## English
 
-**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that adds a chubby Q-style "Fat Fish" to the composer dock: a blue-haired whale girl with dark-blue wavy hair, a looped ahoge, a white frilled maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. The art is original fan art inspired by the "blue Fat Fish" meme, not official material.
+**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that puts a chubby Q-style "Fat Fish" (Dafeiyu) in the composer dock. The front sprite comes from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet): dark-blue wavy hair, a looped ahoge, a white frilled maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. Dafeiyu / whale-girl is a community-created character under CC BY-NC-SA 4.0, not official DeepSeek material.
 
 - Speeds up and bubbles while the agent is working, pauses when the session is waiting on you, and cruises when idle.
 - Click the tank to pet the fish and get a random quip; **Feed** increases today's count in `localStorage` and grows the fish a little.
@@ -73,6 +75,14 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 No network requests. The feeding count stays in this browser under `dsh-fatfish-tank.feed.v1`. The preview image is an illustration, not a screenshot; the live dock and its states were inspected in the running DSH Desktop app during development.
 
+## 素材与授权 / Credits & license
+
+- **代码 / Code** — MIT, see [LICENSE](LICENSE).
+- **角色 / Character** — 大肥鱼 / Dafeiyu / 鲸鱼娘 is a community-created character under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (attribution, non-commercial, share-alike). Not an official DeepSeek character. See the authorization note in [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet).
+- **立绘 / Sprite** — [`sprites/正面_306.png`](https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/729164b077db53cd73924c9fce3ade0eb8ecbdb8/sprites/%E6%AD%A3%E9%9D%A2_306.png) from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) (repo code MIT; character art CC BY-NC-SA 4.0). Changes here: scaled to 50px tall and embedded as a base64 PNG in `client.js`; head-cropped `icon.png`; placed in the `docs/preview.svg` illustration. These adaptations are shared under CC BY-NC-SA 4.0.
+- **参考 / Reference** — [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl).
+- **非商业 / Non-commercial** — Do not sell this plugin or its character assets; do not use them commercially.
+
 ## License
 
-MIT © 2026 DingZhen159
+Code: MIT © 2026 DingZhen159. Character artwork and derivatives: CC BY-NC-SA 4.0. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
