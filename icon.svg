@@ -1,18 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
   <defs>
-    <linearGradient id="dsh-ft-icon-body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffb85c"/>
-      <stop offset="1" stop-color="#ee7a2a"/>
+    <linearGradient id="icon-hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7f9cff"/>
+      <stop offset="0.55" stop-color="#4f6df5"/>
+      <stop offset="1" stop-color="#3348c8"/>
+    </linearGradient>
+    <linearGradient id="icon-iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe4ff"/>
+      <stop offset="0.45" stop-color="#6f9bff"/>
+      <stop offset="1" stop-color="#3457df"/>
     </linearGradient>
   </defs>
-  <path d="M8.6 18C5.9 13.6 3.5 11.9 2 11.2 3.3 15.8 3.3 20.2 2 24.8c1.7-.7 4.1-2.4 6.6-6.8z" fill="#f1903a"/>
-  <path d="M15.4 6.4c3-3.2 7.1-2.7 9.4-.8-2.8.5-5.3 1.6-7.2 3.4z" fill="#ee8a34"/>
-  <ellipse cx="19.4" cy="18.4" rx="12" ry="9.6" fill="url(#dsh-ft-icon-body)"/>
-  <path d="M11.6 21.8c3.1 4.2 11.4 4.6 15.2 1.1-3.6 2-10.3 1.7-15.2-1.1z" fill="#ffd9a1" opacity=".7"/>
-  <path d="M17.6 21.2c-1.9 2.3-.3 4.1 2.7 3.3-.9-1.2-1.7-2.3-2.7-3.3z" fill="#f59a45"/>
-  <circle cx="27.2" cy="16.4" r="3.4" fill="#fff"/>
-  <circle cx="28.3" cy="16.7" r="1.8" fill="#2b1a10"/>
-  <circle cx="29" cy="16" r=".6" fill="#fff"/>
-  <ellipse cx="25" cy="21.2" rx="2.1" ry="1.2" fill="#ff8a80" opacity=".5"/>
-  <path d="M31.2 20.6c1.1.5 2.1.5 3-.1" fill="none" stroke="#8a4a1e" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- back hair -->
+  <path d="M18 3 C9.5 3 4.5 8 4.5 16 C4.5 21 3.2 26 1 30 C5 30 8 28 10 25.2 C11 29 14 31.8 18 32.6 C22 31.8 25 29 26 25.2 C28 28 31 30 35 30 C32.8 26 31.5 21 31.5 16 C31.5 8 26.5 3 18 3 Z" fill="url(#icon-hair)"/>
+
+  <!-- whale fin ears -->
+  <path d="M7 14.5 C4.5 13.2 2.2 14 0.5 17 C2.4 18.2 4 20 5.5 22.5 C5.4 19.5 6 16.8 7 14.5 Z" fill="#2f47c4"/>
+  <path d="M29 14.5 C31.5 13.2 33.8 14 35.5 17 C33.6 18.2 32 20 30.5 22.5 C30.6 19.5 30 16.8 29 14.5 Z" fill="#2f47c4"/>
+  <circle cx="7" cy="15.3" r="1.3" fill="#ffffff"/>
+  <circle cx="29" cy="15.3" r="1.3" fill="#ffffff"/>
+
+  <!-- face -->
+  <ellipse cx="18" cy="17.4" rx="9.2" ry="8.8" fill="#ffe9dc"/>
+
+  <!-- bangs and side locks -->
+  <path d="M9.4 17.5 C8.8 11 12.4 6 18 6 C23.6 6 27.2 11 26.6 17.5 C25 16 24.2 15.5 23.4 17 C22.3 15 21.5 15 20.5 17 C19.5 15 18.7 15 17.7 17 C16.7 15 15.9 15 14.8 17 C13.9 15 13.1 15.5 12 17 C11.2 15.5 10.4 16 9.4 17.5 Z" fill="url(#icon-hair)"/>
+  <path d="M8.2 16.3 C8.5 22 7.8 26 6 29.5" stroke="#4a67ee" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+  <path d="M27.8 16.3 C27.5 22 28.2 26 30 29.5" stroke="#4a67ee" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+  <path d="M12.6 8.8 C14.2 7.5 16.2 6.9 18 6.9" stroke="#b8c9ff" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".85"/>
+
+  <!-- ahoge -->
+  <path d="M18.6 5.8 C18.6 3.2 20.4 1.4 23 1.7 C21.1 2.2 20.1 3.4 19.8 5.9 Z" fill="#3c55d8"/>
+
+  <!-- maid headdress -->
+  <path d="M9.4 9.7 C11.8 5.7 24.2 5.7 26.6 9.7" stroke="#fdfdff" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <circle cx="9.7" cy="9.2" r="1.15" fill="#ffffff"/>
+  <circle cx="12.2" cy="7.2" r="1.25" fill="#ffffff"/>
+  <circle cx="15" cy="6" r="1.3" fill="#ffffff"/>
+  <circle cx="18" cy="5.6" r="1.3" fill="#ffffff"/>
+  <circle cx="21" cy="6" r="1.3" fill="#ffffff"/>
+  <circle cx="23.8" cy="7.2" r="1.25" fill="#ffffff"/>
+  <circle cx="26.3" cy="9.2" r="1.15" fill="#ffffff"/>
+
+  <!-- eyes -->
+  <ellipse cx="14.4" cy="18.9" rx="2.35" ry="2.95" fill="#ffffff"/>
+  <ellipse cx="14.4" cy="19.1" rx="2" ry="2.6" fill="url(#icon-iris)"/>
+  <ellipse cx="14.6" cy="19.2" rx="1" ry="1.4" fill="#16225a"/>
+  <circle cx="13.7" cy="17.7" r=".72" fill="#ffffff"/>
+  <path d="M12 16.9 C12.9 15.8 15.8 15.8 16.8 16.9" stroke="#1c2458" stroke-width=".95" fill="none" stroke-linecap="round"/>
+
+  <ellipse cx="21.6" cy="18.9" rx="2.35" ry="2.95" fill="#ffffff"/>
+  <ellipse cx="21.6" cy="19.1" rx="2" ry="2.6" fill="url(#icon-iris)"/>
+  <ellipse cx="21.4" cy="19.2" rx="1" ry="1.4" fill="#16225a"/>
+  <circle cx="20.7" cy="17.7" r=".72" fill="#ffffff"/>
+  <path d="M19.2 16.9 C20.2 15.8 23.1 15.8 24 16.9" stroke="#1c2458" stroke-width=".95" fill="none" stroke-linecap="round"/>
+
+  <!-- cheeks, mouth -->
+  <ellipse cx="11.2" cy="22.7" rx="1.7" ry="1" fill="#ff9aac" opacity=".5"/>
+  <ellipse cx="24.8" cy="22.7" rx="1.7" ry="1" fill="#ff9aac" opacity=".5"/>
+  <path d="M16.5 23 Q18 25.2 19.5 23 Q18 23.8 16.5 23 Z" fill="#c45172"/>
 </svg>

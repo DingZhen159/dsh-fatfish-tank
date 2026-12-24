@@ -1,10 +1,10 @@
 # 大肥鱼鱼缸 · dsh-fatfish-tank
 
-> 给 DeepSeek Harness 的输入框下方养一条会看会话脸色的鱼。
+> 给 DeepSeek Harness 的输入框下方养一条会看会话脸色的蓝色大肥鱼。
 
 ![大肥鱼鱼缸预览](docs/preview.svg)
 
-`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只圆滚滚的大肥鱼。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的投喂次数。
+`@local/dsh-fatfish-tank` 是一个 DeepSeek Harness 客户端插件：在输入框下方的 composer dock 里放一只 Q 版「大肥鱼」。它是蓝发、白色女仆头饰、鲸鱼鳍耳和鲸尾的鲸鱼娘风格，穿深蓝女仆装，围裙上还有一条小蓝鲸——原创 Q 版同人绘制，灵感来自 DeepSeek 社区梗「蓝色大肥鱼」，不是官方素材。它会跟着当前会话状态游动，可以被戳、被投喂，还会记住今天的喂饭次数。
 
 ## 它做什么
 
@@ -13,7 +13,8 @@
   - 有交互等你回话 → 停在原地，文字变成「大肥鱼在等你」
   - 空闲 → 慢悠悠摸鱼
 - **可交互**：点鱼缸任意位置 → 爱心 + 随机碎碎念；点「投喂」→ 今日投喂次数 +1，鱼稍微长胖一点。
-- **成长称号**：0–3 次「小鱼苗」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
+- **大肥鱼本鱼**：爱吃白饭、有呆毛的蓝色鲸鱼娘；摸一摸会冒出一句「我就是那条蓝色大肥鱼」之类的碎碎念。
+- **成长称号**：0–3 次「小肥鱼」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
 - **彩蛋**：连续快速戳 7 下（每次间隔小于约 1.3 秒）→ 金色传说。
 - **本地化与主题**：中文 / English；界面颜色全部走 `--dsw-alias-*` 主题 token，跟随明暗主题。
 - **可访问性**：整块鱼缸是一个按钮，有键盘焦点环；状态文字是 `role="status"` live region；支持 `prefers-reduced-motion`。
@@ -58,7 +59,7 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 ## English
 
-**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that adds a chubby fish to the composer dock.
+**dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that adds a chubby Q-style "Fat Fish" to the composer dock: a blue-haired whale girl with a white maid headdress, fin ears and a whale tail. The art is original fan art inspired by the "blue Fat Fish" meme, not official material.
 
 - Speeds up and bubbles while the agent is working, pauses when the session is waiting on you, and cruises when idle.
 - Click the tank to pet the fish and get a random quip; **Feed** increases today's count in `localStorage` and grows the fish a little.

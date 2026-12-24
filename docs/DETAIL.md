@@ -1,1 +1,1 @@
-![A chubby orange fish swimming in a rounded tank below the message composer, with its status text and a feed button beside it](preview.svg)
+![A chubby blue-haired whale girl with a white maid headdress, fin ears and a whale tail smiling in a rounded tank below the message composer, with a bowl of rice, her status text and a feed button beside her](preview.svg)

@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-fatfish-tank",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "在输入框下方养一条会跟着会话状态游动的大肥鱼：干活时加速吐泡泡，等你回话时停在原地，摸鱼时慢悠悠；可摸可喂，连戳七下有彩蛋。",
+  "description": "在输入框下方养一条蓝发鲸鱼娘风格的 Q 版「大肥鱼」：会跟着会话状态游动，可摸可喂，连戳七下有彩蛋。",
   "license": "MIT",
   "author": "DingZhen159",
   "keywords": [

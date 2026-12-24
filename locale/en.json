@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fat fish tank",
-    "description": "Adds a chubby fish under the composer that follows the session: it speeds up and bubbles while the agent works, pauses when it is waiting for you, and cruises when idle. Click the fish tank for a quip; Feed records today's feeding count in this browser's localStorage and makes the fish rounder. Poke it seven times in a row for a small surprise. No network requests; the count never leaves this browser.",
+    "description": "Adds a blue-haired whale-girl version of the community 'Fat Fish' under the composer: she speeds up and bubbles while the agent works, pauses when waiting for you, and cruises when idle. Click the tank for a quip; Feed records today's rice-bowl count in this browser's localStorage and makes her rounder. Poke her seven times in a row for a small surprise. No network requests; the count never leaves this browser. Original Q-style fan art inspired by the blue Fat Fish meme; not official material.",
     "detail": "docs/DETAIL.md"
   }
 }

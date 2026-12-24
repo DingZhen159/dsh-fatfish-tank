@@ -1,7 +1,7 @@
 /**
- * 大肥鱼鱼缸 — a chubby fish living in the composer dock.
+ * 大肥鱼鱼缸 — a chubby blue-haired "Fat Fish" (fan-style whale girl) living in the composer dock.
  *
- * The fish reads the session status through the framework-provided
+ * The character reads the session status through the framework-provided
  * `useSessionStatus` hook, so it speeds up while the agent works, waits when
  * the user's answer is needed, and cruises when the session is idle. Feeding
  * counts and the golden-fish easter egg are purely local browser state.
@@ -33,20 +33,20 @@ window.__ModuleLoader__.load({
       'mood.work': '大肥鱼在加班',
       'mood.wait': '大肥鱼在等你',
       'feed': '投喂',
-      'stage.0': '小鱼苗',
+      'stage.0': '小肥鱼',
       'stage.1': '圆滚滚',
       'stage.2': '大肥鱼本鱼',
       'title': '大肥鱼 · {stage} · 今日被投喂 {n} 次 · 点一下鱼缸摸摸它',
-      'quip.feed': '啊呜，今日第 {n} 口，真香。',
+      'quip.feed': '啊呜，今日第 {n} 碗白饭，真香。',
       'quip.golden': '金色传说！今天运气 +1。',
       'quip.stage.1': '圆滚滚达成！',
       'quip.stage.2': '进化成大肥鱼本鱼！',
       'quip.pet.0': '鱼生苦短，先摸为敬。',
-      'quip.pet.1': '别戳啦，会掉鳞的。',
-      'quip.pet.2': '我胖是因为装满了智慧。',
-      'quip.pet.3': '今天的泡泡也是努力的味道。',
-      'quip.pet.4': '你负责写代码，我负责吐泡泡。',
-      'quip.pet.5': '其实我一直在想晚饭。',
+      'quip.pet.1': '别戳啦，呆毛要歪了。',
+      'quip.pet.2': '我不是胖，是装满了白饭。',
+      'quip.pet.3': '我就是那条蓝色大肥鱼。',
+      'quip.pet.4': '你负责写代码，我负责吃白饭。',
+      'quip.pet.5': '没吃饱，游不动。',
       'quip.pet.6': '再戳一下，今天就不加班了。',
       'quip.pet.7': '水很凉，心很热。',
     }
@@ -60,20 +60,20 @@ window.__ModuleLoader__.load({
       'mood.work': 'Fat Fish is grinding',
       'mood.wait': 'Fat Fish is waiting',
       'feed': 'Feed',
-      'stage.0': 'Fry',
+      'stage.0': 'Little Fat Fish',
       'stage.1': 'Round',
       'stage.2': 'The real Fat Fish',
       'title': 'Fat Fish · {stage} · fed {n} times today · click the tank to pet',
-      'quip.feed': 'Nom! Bite {n} today.',
+      'quip.feed': 'Nom! Rice bowl {n} today.',
       'quip.golden': 'Golden legend! Luck +1.',
       'quip.stage.1': 'Officially round!',
       'quip.stage.2': 'Evolved into the real Fat Fish!',
       'quip.pet.0': 'Life is short. Slack off first.',
-      'quip.pet.1': "Careful, you'll lose a scale!",
-      'quip.pet.2': "I'm not chubby, I'm wise.",
-      'quip.pet.3': 'These bubbles taste like effort.',
-      'quip.pet.4': 'You code. I blow bubbles.',
-      'quip.pet.5': "I'm mostly thinking about dinner.",
+      'quip.pet.1': "Careful, you'll bend my ahoge!",
+      'quip.pet.2': "I'm not chubby, I'm full of rice.",
+      'quip.pet.3': "I'm that famous blue Fat Fish.",
+      'quip.pet.4': 'You write the code; I eat the rice.',
+      'quip.pet.5': 'Too hungry to swim.',
       'quip.pet.6': 'One more poke and I clock out.',
       'quip.pet.7': 'Cold water, warm heart.',
     }
@@ -127,7 +127,7 @@ window.__ModuleLoader__.load({
   gap: 8px;
   max-width: 100%;
   min-width: 0;
-  height: 30px;
+  height: 38px;
   color: var(--dsw-alias-label-secondary);
   font-size: 12px;
   line-height: 16px;
@@ -136,9 +136,9 @@ window.__ModuleLoader__.load({
 .dsh-ft-tank {
   position: relative;
   box-sizing: border-box;
-  flex: 0 1 130px;
-  min-width: 100px;
-  height: 30px;
+  flex: 0 1 138px;
+  min-width: 108px;
+  height: 38px;
   overflow: hidden;
   border: 1px solid var(--dsw-alias-border-l1);
   border-radius: 999px;
@@ -152,14 +152,14 @@ window.__ModuleLoader__.load({
   display: -webkit-box;
   flex: 0 1 118px;
   min-width: 48px;
-  max-height: 28px;
+  max-height: 30px;
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   line-clamp: 2;
   color: var(--dsw-alias-label-secondary);
-  font-size: 11px;
-  line-height: 13px;
+  font-size: 12px;
+  line-height: 14px;
   word-break: break-word;
 }
 .dsh-ft-root[data-mood='work'] .dsh-ft-text { color: var(--dsw-alias-label-primary); }
@@ -179,9 +179,9 @@ window.__ModuleLoader__.load({
 .dsh-ft-swimmer {
   position: absolute;
   left: 4%;
-  bottom: 1px;
-  width: 44px;
-  height: 27px;
+  bottom: 0;
+  width: 50px;
+  height: 37px;
   animation: dsh-ft-swim 16s linear infinite;
 }
 .dsh-ft-root[data-mood='work'] .dsh-ft-swimmer { animation-duration: 5s; }
@@ -203,7 +203,7 @@ window.__ModuleLoader__.load({
   overflow: visible;
   animation: dsh-ft-bob 2.8s ease-in-out infinite;
 }
-.dsh-ft-fish:hover .dsh-ft-art { transform: scale(calc(var(--ft-scale, 1) * 1.05)); }
+.dsh-ft-fish:hover .dsh-ft-art { transform: scale(calc(var(--ft-scale, 1) * 1.03)); }
 .dsh-ft-tail {
   transform-box: fill-box;
   transform-origin: 100% 50%;
@@ -277,14 +277,14 @@ window.__ModuleLoader__.load({
 .dsh-ft-sparkles i:nth-child(3) { right: 24%; top: 8px; animation-delay: .44s; }
 .dsh-ft-sparkles i:nth-child(4) { right: 12%; top: 14px; animation-delay: .66s; }
 .dsh-ft-root[data-golden='true'] .dsh-ft-art > svg {
-  filter: saturate(1.55) hue-rotate(-16deg) brightness(1.1) drop-shadow(0 0 3px #ffd35c);
+  filter: saturate(1.35) hue-rotate(155deg) brightness(1.12) drop-shadow(0 0 3px #ffd35c);
 }
 .dsh-ft-feed {
   flex: none;
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  height: 24px;
+  height: 26px;
   padding: 0 8px;
   border: 1px solid var(--dsw-alias-border-l1);
   border-radius: 999px;
@@ -319,8 +319,8 @@ window.__ModuleLoader__.load({
 }
 @keyframes dsh-ft-swim {
   0% { left: 4%; transform: scaleX(1) rotate(-1.5deg); }
-  46% { left: calc(100% - 48px); transform: scaleX(1) rotate(-1.5deg); }
-  50% { left: calc(100% - 48px); transform: scaleX(-1) rotate(1.5deg); }
+  46% { left: calc(100% - 52px); transform: scaleX(1) rotate(-1.5deg); }
+  50% { left: calc(100% - 52px); transform: scaleX(-1) rotate(1.5deg); }
   96% { left: 4%; transform: scaleX(-1) rotate(1.5deg); }
   100% { left: 4%; transform: scaleX(1) rotate(-1.5deg); }
 }
@@ -335,12 +335,12 @@ window.__ModuleLoader__.load({
 @keyframes dsh-ft-rise {
   0% { transform: translateY(0) scale(.6); opacity: 0; }
   16% { opacity: .7; }
-  100% { transform: translateY(-30px) scale(1.15); opacity: 0; }
+  100% { transform: translateY(-38px) scale(1.15); opacity: 0; }
 }
 @keyframes dsh-ft-heart {
   0% { transform: translateY(0) rotate(-45deg) scale(.5); opacity: 0; }
   25% { opacity: .95; }
-  100% { transform: translateY(-15px) rotate(-45deg) scale(1.05); opacity: 0; }
+  100% { transform: translateY(-17px) rotate(-45deg) scale(1.05); opacity: 0; }
 }
 @keyframes dsh-ft-sparkle {
   0%, 100% { transform: rotate(45deg) scale(.25); opacity: .2; }
@@ -363,52 +363,84 @@ window.__ModuleLoader__.load({
 }
 `
 
-    function FishArt(props) {
-      const gradientId = props.gradientId
-      return h(
-        'svg',
-        { viewBox: '0 0 64 40', role: 'presentation', focusable: 'false' },
-        h(
-          'defs',
-          null,
-          h(
-            'linearGradient',
-            { id: gradientId, x1: '0', y1: '0', x2: '0', y2: '1' },
-            h('stop', { offset: '0', stopColor: '#ffb85c' }),
-            h('stop', { offset: '1', stopColor: '#ef7d2a' }),
-          ),
-        ),
-        h(
-          'g',
-          { className: 'dsh-ft-tail' },
-          h('path', {
-            d: 'M13 21 C7 14 4 11 2 10 C4 15 4 27 2 32 C5 30 9 26 13 21 Z',
-            fill: '#f1903a',
-          }),
-        ),
-        h('path', {
-          d: 'M27 10 C31 2 40 2 45 8 C39 7 33 8 29 12 Z',
-          fill: '#f39a45',
-        }),
-        h('ellipse', { cx: '34', cy: '22', rx: '22', ry: '15', fill: `url(#${gradientId})` }),
-        h('path', {
-          d: 'M16 27 C24 36 44 36 52 26 C43 31 27 31 16 27 Z',
-          fill: '#ffd9a1',
-          opacity: '0.65',
-        }),
-        h('path', { d: 'M30 28 C25 34 30 37 36 33 Z', fill: '#f8a54d' }),
-        h('circle', { cx: '46', cy: '18', r: '5.2', fill: '#fff' }),
-        h('circle', { cx: '47.5', cy: '18.4', r: '2.7', fill: '#2b1a10' }),
-        h('circle', { cx: '48.5', cy: '17.4', r: '0.9', fill: '#fff' }),
-        h('ellipse', { cx: '42.5', cy: '26', rx: '3.4', ry: '2', fill: '#ff8a80', opacity: '0.5' }),
-        h('path', {
-          d: 'M51.5 24 Q54.5 25.8 57 24.2',
-          fill: 'none',
-          stroke: '#8a4a1e',
-          strokeWidth: '1.4',
-          strokeLinecap: 'round',
-        }),
-      )
+    /**
+     * Static artwork for the blue-haired "Fat Fish" (a fan-style whale girl).
+     * The markup is a fixed constant apart from the sanitized gradient uid, so
+     * setting it as SVG innerHTML never touches user input.
+     */
+    function artMarkup(uid) {
+      return `
+  <defs>
+    <linearGradient id="dsh-ft-hair-${uid}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7f9cff"/>
+      <stop offset="0.55" stop-color="#4f6df5"/>
+      <stop offset="1" stop-color="#3348c8"/>
+    </linearGradient>
+    <linearGradient id="dsh-ft-dress-${uid}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35479f"/>
+      <stop offset="1" stop-color="#1d2a66"/>
+    </linearGradient>
+    <linearGradient id="dsh-ft-iris-${uid}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe4ff"/>
+      <stop offset="0.45" stop-color="#6f9bff"/>
+      <stop offset="1" stop-color="#3457df"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 3 C21 3 10 13 11 27 C11.5 35 9 44 4 50 C10 50 16 47 20 42 C21 48 27 52 32 54 L38 54 L44 54 C49 52 55 48 56 42 C60 47 66 50 72 50 C67 44 64.5 35 65 27 C66 13 55 3 38 3 Z" fill="url(#dsh-ft-hair-${uid})"/>
+  <g class="dsh-ft-tail">
+    <path d="M29 51 C21 54 12 53 8 48 C5 45 2.5 41 1.5 37 C6 38 9.5 40.5 12.5 43.5 C11.5 38 12.5 34 15.5 31 C16.5 37 18.5 42.5 22.5 46.5 C24.5 48.5 26.5 50 29 51 Z" fill="#2b3ea8"/>
+    <path d="M11.5 44.5 C15 47 19 49.5 23 51" stroke="#6f8bff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <path d="M15 24 C9 21 4 22 1 27 C5 29 9 32 12 36 C11 31 12 27 15 24 Z" fill="#2f47c4"/>
+  <path d="M11 26 C7 25 4 25.5 2.5 27.5 C5 29 7.5 31 9.5 33 C9 30.5 9.5 28 11 26 Z" fill="#6d89ff" opacity=".85"/>
+  <path d="M61 24 C67 21 72 22 75 27 C71 29 67 32 64 36 C65 31 64 27 61 24 Z" fill="#2f47c4"/>
+  <path d="M65 26 C69 25 72 25.5 73.5 27.5 C71 29 68.5 31 66.5 33 C67 30.5 66.5 28 65 26 Z" fill="#6d89ff" opacity=".85"/>
+  <circle cx="16" cy="25.5" r="2.2" fill="#ffffff"/>
+  <circle cx="13.6" cy="28" r="1.5" fill="#f2f6ff"/>
+  <circle cx="60" cy="25.5" r="2.2" fill="#ffffff"/>
+  <circle cx="62.4" cy="28" r="1.5" fill="#f2f6ff"/>
+  <path d="M33.5 41 L42.5 41 L43.5 47 L32.5 47 Z" fill="#ffe9dc"/>
+  <path d="M25 46 C30 43 46 43 51 46 L54 56 L22 56 Z" fill="url(#dsh-ft-dress-${uid})"/>
+  <path d="M26 46.5 C29 44.5 34 44.5 38 46 C42 44.5 47 44.5 50 46.5 L48 50 C44 48.5 41 48.5 38 49.5 C35 48.5 32 48.5 28 50 Z" fill="#fdfdff"/>
+  <path d="M31 49 C34 47.5 42 47.5 45 49 L48 56 L28 56 Z" fill="#f7f9ff"/>
+  <ellipse cx="38" cy="53.4" rx="2.7" ry="1.7" fill="#4d6bfe"/>
+  <path d="M40.5 52.4 C41.5 51.4 42.5 51 43.4 50.8 C43.2 52 43 53.2 43.4 54.2 C42.3 53.8 41.3 53.4 40.5 52.4 Z" fill="#4d6bfe"/>
+  <path d="M34.2 46 L38 47.3 L41.8 46 L41.2 48.6 L38 47.7 L34.8 48.6 Z" fill="#27347f"/>
+  <circle cx="38" cy="47.3" r="1.1" fill="#eef3ff"/>
+  <ellipse cx="38" cy="27" rx="16" ry="15" fill="#ffe9dc"/>
+  <path d="M22 27 C21 16 28 8 38 8 C48 8 55 16 54 27 C51.5 24 50 23 48.5 26 C46.5 22 45 22 43.5 26 C41.5 22 40 22 38 26 C36 22 34.5 22 32.5 26 C31 22 29.5 22 27.5 26 C26 23 24.5 24 22 27 Z" fill="url(#dsh-ft-hair-${uid})"/>
+  <path d="M19 26 C20 36 18 43 14 49" stroke="#4a67ee" stroke-width="4.6" fill="none" stroke-linecap="round"/>
+  <path d="M57 26 C56 36 58 43 62 49" stroke="#4a67ee" stroke-width="4.6" fill="none" stroke-linecap="round"/>
+  <path d="M28 12 C31 9.5 35 8.5 39 8.5" stroke="#b8c9ff" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".85"/>
+  <path d="M46 10 C50 12 52 15 53 19" stroke="#8fa9ff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".7"/>
+  <path d="M39 8 C39 3.2 42.5 0.8 47.5 2 C44 2.5 42.5 4.7 42.5 8 Z" fill="#3c55d8"/>
+  <path d="M21 14 C26 6.5 50 6.5 55 14" stroke="#fdfdff" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <circle cx="22" cy="12.6" r="2" fill="#ffffff"/>
+  <circle cx="27" cy="9.3" r="2.2" fill="#ffffff"/>
+  <circle cx="32.5" cy="7.3" r="2.3" fill="#ffffff"/>
+  <circle cx="38" cy="6.6" r="2.3" fill="#ffffff"/>
+  <circle cx="43.5" cy="7.3" r="2.3" fill="#ffffff"/>
+  <circle cx="49" cy="9.3" r="2.2" fill="#ffffff"/>
+  <circle cx="54" cy="12.6" r="2" fill="#ffffff"/>
+  <path d="M23 15 C29 9 47 9 53 15" stroke="#d8e2ff" stroke-width=".7" fill="none" stroke-linecap="round"/>
+  <ellipse cx="31.5" cy="29.7" rx="4.1" ry="5.2" fill="#ffffff"/>
+  <ellipse cx="31.5" cy="30" rx="3.5" ry="4.6" fill="url(#dsh-ft-iris-${uid})"/>
+  <ellipse cx="31.8" cy="30.2" rx="1.7" ry="2.4" fill="#16225a"/>
+  <circle cx="30.3" cy="28" r="1.25" fill="#ffffff"/>
+  <circle cx="32.8" cy="32" r=".65" fill="#ffffff" opacity=".9"/>
+  <path d="M27.4 26.6 C29 24.7 34 24.7 35.7 26.6" stroke="#1c2458" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="44.5" cy="29.7" rx="4.1" ry="5.2" fill="#ffffff"/>
+  <ellipse cx="44.5" cy="30" rx="3.5" ry="4.6" fill="url(#dsh-ft-iris-${uid})"/>
+  <ellipse cx="44.2" cy="30.2" rx="1.7" ry="2.4" fill="#16225a"/>
+  <circle cx="43.1" cy="28" r="1.25" fill="#ffffff"/>
+  <circle cx="45.6" cy="32" r=".65" fill="#ffffff" opacity=".9"/>
+  <path d="M40.3 26.6 C42 24.7 47 24.7 48.6 26.6" stroke="#1c2458" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="26.5" cy="36.4" rx="3.3" ry="1.9" fill="#ff9aac" opacity=".5"/>
+  <ellipse cx="49.5" cy="36.4" rx="3.3" ry="1.9" fill="#ff9aac" opacity=".5"/>
+  <circle cx="38" cy="34.2" r=".55" fill="#e6a48d" opacity=".8"/>
+  <path d="M34.7 37.1 Q38 40.6 41.3 37.1 Q38 38.4 34.7 37.1 Z" fill="#c45172"/>
+  <path d="M36.4 38.8 Q38 40.3 39.6 38.8" stroke="#ffa3b6" stroke-width="1" fill="none" stroke-linecap="round"/>
+`
     }
 
     function FatFishTank(props) {
@@ -427,7 +459,7 @@ window.__ModuleLoader__.load({
       const [goldenAt, setGoldenAt] = useState(0)
       const lastPetRef = useRef(-1)
       const rapidRef = useRef({ at: 0, count: 0 })
-      const gradientId = `dsh-ft-body-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`
+      const artUid = useId().replace(/[^a-zA-Z0-9_-]/g, '')
 
       useEffect(() => {
         if (quip === null) return undefined
@@ -501,7 +533,7 @@ window.__ModuleLoader__.load({
       const stageKey = stageOf(count)
       const title = t('title', { stage: t(`stage.${stageKey}`), n: count })
       const labelText = quip === null ? moodLabel : t(quip.key, { n: quip.n })
-      const scale = 1 + Math.min(count, 10) * 0.007
+      const scale = 1 + Math.min(count, 10) * 0.002
       const golden = goldenAt > 0
 
       return h(
@@ -547,7 +579,12 @@ window.__ModuleLoader__.load({
                 h(
                   'span',
                   { className: 'dsh-ft-art', style: { '--ft-scale': String(scale) } },
-                  h(FishArt, { gradientId }),
+                  h('svg', {
+                    viewBox: '0 0 76 56',
+                    'aria-hidden': 'true',
+                    focusable: 'false',
+                    dangerouslySetInnerHTML: { __html: artMarkup(artUid) },
+                  }),
                 ),
               ),
             ),
