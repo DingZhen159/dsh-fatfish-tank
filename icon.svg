@@ -1,64 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
   <defs>
     <linearGradient id="icon-hair" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3153d2"/>
-      <stop offset="0.55" stop-color="#4c7ee9"/>
-      <stop offset="1" stop-color="#8bc7ff"/>
+      <stop offset="0" stop-color="#20367f"/>
+      <stop offset="0.55" stop-color="#2f4fae"/>
+      <stop offset="1" stop-color="#4471dc"/>
     </linearGradient>
     <linearGradient id="icon-iris" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c9ebff"/>
-      <stop offset="0.45" stop-color="#6fa6ff"/>
-      <stop offset="1" stop-color="#2f57de"/>
+      <stop offset="0" stop-color="#b7dbff"/>
+      <stop offset="0.45" stop-color="#4d8dff"/>
+      <stop offset="1" stop-color="#1f45b0"/>
     </linearGradient>
   </defs>
 
-  <!-- long hair -->
-  <path d="M18 6 C10 6 5 11 5 18 C5 24 4 29 1 33 C5 33 8 31 10 28 C11 33 14 35 18 36 C22 35 25 33 26 28 C28 31 31 33 35 33 C32 29 31 24 31 18 C31 11 26 6 18 6 Z" fill="url(#icon-hair)"/>
+  <!-- long wavy hair -->
+  <path d="M18 6 C10.5 6 5.5 11 5.5 18 C5.5 23 4.5 28 1.5 32.5 C5.5 32.5 8.5 30.5 10.8 27.6 C11.8 32 14.4 34.6 18 35.2 C21.6 34.6 24.2 32 25.2 27.6 C27.5 30.5 30.5 32.5 34.5 32.5 C31.5 28 30.5 23 30.5 18 C30.5 11 25.5 6 18 6 Z" fill="url(#icon-hair)"/>
 
   <!-- whale fin ears -->
-  <path d="M8 15 C5 13.4 2.5 14 0.6 17 C2.6 18.3 4.2 20.2 5.6 22.8 C5.5 19.8 6.2 17.1 8 15 Z" fill="#2e48c1"/>
-  <path d="M28 15 C31 13.4 33.5 14 35.4 17 C33.4 18.3 31.8 20.2 30.4 22.8 C30.5 19.8 29.8 17.1 28 15 Z" fill="#2e48c1"/>
-  <circle cx="7.6" cy="15.6" r="1.3" fill="#ffffff"/>
-  <circle cx="28.4" cy="15.6" r="1.3" fill="#ffffff"/>
+  <path d="M8 15 C5 13.2 2.5 13.8 0.6 17 C2.6 18.3 4.2 20.2 5.6 22.8 C5.5 19.8 6.2 17.1 8 15 Z" fill="#2742a6"/>
+  <path d="M28 15 C31 13.2 33.5 13.8 35.4 17 C33.4 18.3 31.8 20.2 30.4 22.8 C30.5 19.8 29.8 17.1 28 15 Z" fill="#2742a6"/>
+  <circle cx="7.6" cy="15.8" r="1.25" fill="#ffffff"/>
+  <circle cx="5.8" cy="17.6" r=".9" fill="#f3f7ff"/>
+  <circle cx="28.4" cy="15.8" r="1.25" fill="#ffffff"/>
+  <circle cx="30.2" cy="17.6" r=".9" fill="#f3f7ff"/>
+
+  <!-- blue side bows -->
+  <path d="M8 13.2 L4.4 11.2 L4.1 15.4 Z" fill="#3e7bf0"/>
+  <path d="M8 13.2 L11.6 11.2 L11.9 15.4 Z" fill="#3e7bf0"/>
+  <circle cx="8" cy="13.2" r="1.15" fill="#7fa7ff"/>
+  <path d="M28 13.2 L31.6 11.2 L31.9 15.4 Z" fill="#3e7bf0"/>
+  <path d="M28 13.2 L24.4 11.2 L24.1 15.4 Z" fill="#3e7bf0"/>
+  <circle cx="28" cy="13.2" r="1.15" fill="#7fa7ff"/>
 
   <!-- maid headdress -->
-  <path d="M10 11.4 C12.5 7.6 23.5 7.6 26 11.4" stroke="#fdfdff" stroke-width="1.9" fill="none" stroke-linecap="round"/>
-  <circle cx="10.4" cy="10.8" r="1.1" fill="#ffffff"/>
-  <circle cx="13" cy="8.8" r="1.25" fill="#ffffff"/>
-  <circle cx="15.7" cy="7.6" r="1.3" fill="#ffffff"/>
-  <circle cx="18" cy="7.2" r="1.3" fill="#ffffff"/>
-  <circle cx="20.3" cy="7.6" r="1.3" fill="#ffffff"/>
-  <circle cx="23" cy="8.8" r="1.25" fill="#ffffff"/>
-  <circle cx="25.6" cy="10.8" r="1.1" fill="#ffffff"/>
+  <path d="M9.8 11.4 C12.2 7.4 23.8 7.4 26.2 11.4" stroke="#fdfdff" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <circle cx="10.2" cy="10.8" r="1.1" fill="#ffffff"/>
+  <circle cx="12.8" cy="8.9" r="1.25" fill="#ffffff"/>
+  <circle cx="15.5" cy="7.8" r="1.3" fill="#ffffff"/>
+  <circle cx="18" cy="7.4" r="1.3" fill="#ffffff"/>
+  <circle cx="20.5" cy="7.8" r="1.3" fill="#ffffff"/>
+  <circle cx="23.2" cy="8.9" r="1.25" fill="#ffffff"/>
+  <circle cx="25.8" cy="10.8" r="1.1" fill="#ffffff"/>
 
-  <!-- whale-tail ahoge -->
-  <path d="M18 12.2 C18.2 9.5 18.2 7.8 18 5.8" stroke="#2942b8" stroke-width="1.7" fill="none" stroke-linecap="round"/>
-  <path d="M18 7.6 C16 7.6 13.5 6.5 11.6 4.2 C14.2 3.9 16.5 4.6 18 6 C19.5 4.6 21.8 3.9 24.4 4.2 C22.5 6.5 20 7.6 18 7.6 Z" fill="#2f49c8"/>
+  <!-- looped ahoge -->
+  <path d="M17.6 10 C15.3 7.2 15.6 3.6 18.6 2.7 C21.7 1.8 23.5 5.2 21.2 7.4 C20.3 8.2 19.2 8.5 18.2 8.8" fill="none" stroke="#223a8f" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M16.9 6.2 C17.3 4.8 18.4 3.9 19.6 3.8" fill="none" stroke="#6f93ff" stroke-width=".55" stroke-linecap="round"/>
 
   <!-- face -->
-  <ellipse cx="18" cy="19.5" rx="9" ry="8.6" fill="#ffe9dc"/>
+  <ellipse cx="18" cy="19.6" rx="9" ry="8.6" fill="#ffe9dc"/>
 
   <!-- bangs and side locks -->
-  <path d="M9.3 19.5 C8.7 12.8 12.5 8 18 8 C23.5 8 27.3 12.8 26.7 19.5 C25.1 17.6 24.2 17 23.3 19 C22.2 16.5 21.4 16.5 20.4 19 C19.5 16.5 18.7 16.5 17.8 19 C16.8 16.5 16 16.5 14.9 19 C14 16.5 13.1 17.4 12.1 19.3 C11.3 17.6 10.3 18 9.3 19.5 Z" fill="url(#icon-hair)"/>
-  <path d="M8.2 18 C8.5 23.5 7.8 27.5 6 31" stroke="#3c64dc" stroke-width="2.7" fill="none" stroke-linecap="round"/>
-  <path d="M27.8 18 C27.5 23.5 28.2 27.5 30 31" stroke="#3c64dc" stroke-width="2.7" fill="none" stroke-linecap="round"/>
-  <path d="M12.8 10.4 C14.4 9.2 16.2 8.8 18 8.8" stroke="#b8d2ff" stroke-width=".9" fill="none" stroke-linecap="round" opacity=".85"/>
+  <path d="M9.3 19.6 C8.7 12.9 12.5 8.1 18 8.1 C23.5 8.1 27.3 12.9 26.7 19.6 C25.1 17.7 24.2 17.1 23.3 19.1 C22.2 16.6 21.4 16.6 20.4 19.1 C19.5 16.6 18.7 16.6 17.8 19.1 C16.8 16.6 16 16.6 14.9 19.1 C14 16.6 13.1 17.5 12.1 19.4 C11.3 17.7 10.3 18.1 9.3 19.6 Z" fill="url(#icon-hair)"/>
+  <path d="M8.2 18.1 C8.5 23.5 7.8 27.5 6 31" stroke="#2b459c" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+  <path d="M27.8 18.1 C27.5 23.5 28.2 27.5 30 31" stroke="#2b459c" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+  <path d="M12.8 10.5 C14.4 9.3 16.2 8.9 18 8.9" stroke="#8fb2ff" stroke-width=".85" fill="none" stroke-linecap="round" opacity=".85"/>
 
-  <!-- eyes -->
-  <ellipse cx="14.4" cy="20.2" rx="2.5" ry="3.2" fill="#ffffff"/>
-  <ellipse cx="14.4" cy="20.4" rx="2.1" ry="2.8" fill="url(#icon-iris)"/>
-  <ellipse cx="14.6" cy="20.5" rx="1" ry="1.45" fill="#16225a"/>
-  <circle cx="13.6" cy="18.9" r=".75" fill="#ffffff"/>
-  <path d="M11.6 18 C12.7 16.6 15.8 16.6 17 18" stroke="#1c2458" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <!-- half-lidded eyes -->
+  <ellipse cx="14.4" cy="20.2" rx="2.45" ry="3" fill="#ffffff"/>
+  <ellipse cx="14.4" cy="20.4" rx="2.1" ry="2.7" fill="url(#icon-iris)"/>
+  <ellipse cx="14.6" cy="20.5" rx=".95" ry="1.4" fill="#16225a"/>
+  <circle cx="13.6" cy="19.1" r=".72" fill="#ffffff"/>
+  <path d="M11.8 18.2 C12.9 17.1 15.9 17.1 17 18.2" stroke="#1b2450" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M11.8 18.2 L11.2 17.4" stroke="#1b2450" stroke-width=".75" fill="none" stroke-linecap="round"/>
 
-  <ellipse cx="21.6" cy="20.2" rx="2.5" ry="3.2" fill="#ffffff"/>
-  <ellipse cx="21.6" cy="20.4" rx="2.1" ry="2.8" fill="url(#icon-iris)"/>
-  <ellipse cx="21.4" cy="20.5" rx="1" ry="1.45" fill="#16225a"/>
-  <circle cx="20.7" cy="18.9" r=".75" fill="#ffffff"/>
-  <path d="M19 18 C20.2 16.6 23.3 16.6 24.4 18" stroke="#1c2458" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <ellipse cx="21.6" cy="20.2" rx="2.45" ry="3" fill="#ffffff"/>
+  <ellipse cx="21.6" cy="20.4" rx="2.1" ry="2.7" fill="url(#icon-iris)"/>
+  <ellipse cx="21.4" cy="20.5" rx="1" ry="1.4" fill="#16225a"/>
+  <circle cx="20.7" cy="19.1" r=".72" fill="#ffffff"/>
+  <path d="M19 18.2 C20.1 17.1 23.1 17.1 24.2 18.2" stroke="#1b2450" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M24.2 18.2 L24.8 17.4" stroke="#1b2450" stroke-width=".75" fill="none" stroke-linecap="round"/>
 
-  <!-- cheeks and mouth -->
-  <ellipse cx="11.1" cy="24.2" rx="1.7" ry="1" fill="#ff9aac" opacity=".5"/>
-  <ellipse cx="24.9" cy="24.2" rx="1.7" ry="1" fill="#ff9aac" opacity=".5"/>
-  <path d="M16.4 24.4 Q18 26.6 19.6 24.4 Q18 25.2 16.4 24.4 Z" fill="#c45172"/>
+  <!-- cheeks and pout -->
+  <ellipse cx="11.1" cy="24" rx="1.7" ry="1" fill="#ff9aac" opacity=".45"/>
+  <ellipse cx="24.9" cy="24" rx="1.7" ry="1" fill="#ff9aac" opacity=".45"/>
+  <ellipse cx="18" cy="24.7" rx=".95" ry="1.1" fill="#c45172"/>
 </svg>

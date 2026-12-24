@@ -1,1 +1,1 @@
-![A chubby blue-haired whale girl with a whale-tail ahoge, long blue hair, white maid headdress and fin ears smiling in a rounded tank below the message composer, holding a bowl of rice, with her status text and a feed button beside her](preview.svg)
+![A chubby dark-blue-haired whale girl with a looped ahoge, white frilled maid headdress, blue side bows, whale-fin ears and a whale tail, wearing a navy maid dress with a white apron and blue whale emblem, pouting in a rounded tank below the message composer, with her status text and a feed button beside her](preview.svg)
