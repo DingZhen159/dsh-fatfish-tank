@@ -78,6 +78,11 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 No network requests. The feeding count stays in this browser under `dsh-fatfish-tank.feed.v1`. The preview image is an illustration, not a screenshot; the live dock and its states were inspected in the running DSH Desktop app during development.
 
+## 开发
+
+- [DEVELOPMENT.md](DEVELOPMENT.md) — 开发/验证环境、已知报错原因、不兼容范围与限制
+- [CHANGELOG.md](CHANGELOG.md) — 版本记录
+
 ## 素材与授权 / Credits & license
 
 - **代码 / Code** — MIT, see [LICENSE](LICENSE).
