@@ -13,126 +13,124 @@
   <circle cx="516" cy="134" r="17" fill="#4b8fe2"/>
   <path d="M516 142v-16m-6 6 6-6 6 6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="60" y="190" width="250" height="78" rx="39" fill="url(#pv-tank)" stroke="#b9cfea" stroke-width="2"/>
-  <circle cx="94" cy="246" r="5" fill="#a9c9f6" opacity=".8"/>
-  <circle cx="112" cy="222" r="4" fill="#b9d4fa" opacity=".8"/>
-  <circle cx="230" cy="232" r="4" fill="#a9c9f6" opacity=".8"/>
-  <circle cx="250" cy="212" r="3" fill="#b9d4fa" opacity=".8"/>
-  <circle cx="292" cy="242" r="5" fill="#a9c9f6" opacity=".8"/>
-  <circle cx="300" cy="218" r="3" fill="#b9d4fa" opacity=".8"/>
+  <rect x="60" y="186" width="270" height="88" rx="44" fill="url(#pv-tank)" stroke="#b9cfea" stroke-width="2"/>
+  <circle cx="91" cy="252" r="5" fill="#a9c9f6" opacity=".8"/>
+  <circle cx="105" cy="226" r="4" fill="#b9d4fa" opacity=".8"/>
+  <circle cx="98" cy="204" r="3" fill="#c2d9fb" opacity=".8"/>
+  <circle cx="296" cy="248" r="5" fill="#a9c9f6" opacity=".8"/>
+  <circle cx="310" cy="226" r="4" fill="#b9d4fa" opacity=".8"/>
+  <circle cx="272" cy="204" r="3" fill="#c2d9fb" opacity=".8"/>
 
-  <g transform="translate(118 195) scale(1.25)">
+  <g transform="translate(124 194) scale(1.15)">
 
   <defs>
     <linearGradient id="pv-hair" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7f9cff"/>
-      <stop offset="0.55" stop-color="#4f6df5"/>
-      <stop offset="1" stop-color="#3348c8"/>
+      <stop offset="0" stop-color="#2f4ecf"/>
+      <stop offset="0.55" stop-color="#4a7be6"/>
+      <stop offset="1" stop-color="#8bc7ff"/>
     </linearGradient>
     <linearGradient id="pv-dress" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#35479f"/>
-      <stop offset="1" stop-color="#1d2a66"/>
+      <stop offset="0" stop-color="#31479c"/>
+      <stop offset="1" stop-color="#1b2860"/>
     </linearGradient>
     <linearGradient id="pv-iris" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#bfe4ff"/>
-      <stop offset="0.45" stop-color="#6f9bff"/>
-      <stop offset="1" stop-color="#3457df"/>
+      <stop offset="0" stop-color="#c9ebff"/>
+      <stop offset="0.45" stop-color="#6fa6ff"/>
+      <stop offset="1" stop-color="#2f57de"/>
     </linearGradient>
   </defs>
 
-  <!-- back hair -->
-  <path d="M38 3 C21 3 10 13 11 27 C11.5 35 9 44 4 50 C10 50 16 47 20 42 C21 48 27 52 32 54 L38 54 L44 54 C49 52 55 48 56 42 C60 47 66 50 72 50 C67 44 64.5 35 65 27 C66 13 55 3 38 3 Z" fill="url(#pv-hair)"/>
+  
+  <path d="M44 8 C25 8 14 20 14 35 C14 45 10 54 2 60 C10 61 18 58 24 53 C24 59 29 63 36 64 L52 64 C59 63 64 59 64 53 C70 58 78 61 86 60 C78 54 74 45 74 35 C74 20 63 8 44 8 Z" fill="url(#pv-hair)"/>
 
-  <!-- whale tail behind the body -->
+  
   <g class="dsh-ft-tail">
-    <path d="M29 51 C21 54 12 53 8 48 C5 45 2.5 41 1.5 37 C6 38 9.5 40.5 12.5 43.5 C11.5 38 12.5 34 15.5 31 C16.5 37 18.5 42.5 22.5 46.5 C24.5 48.5 26.5 50 29 51 Z" fill="#2b3ea8"/>
-    <path d="M11.5 44.5 C15 47 19 49.5 23 51" stroke="#6f8bff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".85"/>
+    <path d="M68 58 C76 60 84 56 87 47 C83 50 80 49 78 46 C82 44 85 40 87 36 C82 38 77 43 74 49 C75 43 73 39 70 36 C71 44 69 52 64 58 Z" fill="#2b44bd"/>
+    <path d="M73 54 C77 53 81 49 83 45" stroke="#6f8bff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".85"/>
   </g>
 
-  <!-- whale fin ears -->
-  <path d="M15 24 C9 21 4 22 1 27 C5 29 9 32 12 36 C11 31 12 27 15 24 Z" fill="#2f47c4"/>
-  <path d="M11 26 C7 25 4 25.5 2.5 27.5 C5 29 7.5 31 9.5 33 C9 30.5 9.5 28 11 26 Z" fill="#6d89ff" opacity=".85"/>
-  <path d="M61 24 C67 21 72 22 75 27 C71 29 67 32 64 36 C65 31 64 27 61 24 Z" fill="#2f47c4"/>
-  <path d="M65 26 C69 25 72 25.5 73.5 27.5 C71 29 68.5 31 66.5 33 C67 30.5 66.5 28 65 26 Z" fill="#6d89ff" opacity=".85"/>
-  <circle cx="16" cy="25.5" r="2.2" fill="#ffffff"/>
-  <circle cx="13.6" cy="28" r="1.5" fill="#f2f6ff"/>
-  <circle cx="60" cy="25.5" r="2.2" fill="#ffffff"/>
-  <circle cx="62.4" cy="28" r="1.5" fill="#f2f6ff"/>
+  
+  <path d="M20 26 C13 22 6 23 1 29 C6 32 10 36 13 41 C13 35 15 30 20 26 Z" fill="#2e48c1"/>
+  <path d="M16 28 C11 26 7 26.5 4 29.5 C7 31 10 34 12 37 C12 34 13 31 16 28 Z" fill="#6d95ff" opacity=".8"/>
+  <path d="M68 26 C75 22 82 23 87 29 C82 32 78 36 75 41 C75 35 73 30 68 26 Z" fill="#2e48c1"/>
+  <path d="M72 28 C77 26 81 26.5 84 29.5 C81 31 78 34 76 37 C76 34 75 31 72 28 Z" fill="#6d95ff" opacity=".8"/>
+  <circle cx="20" cy="27.5" r="2.4" fill="#ffffff"/>
+  <circle cx="68" cy="27.5" r="2.4" fill="#ffffff"/>
 
-  <!-- neck -->
-  <path d="M33.5 41 L42.5 41 L43.5 47 L32.5 47 Z" fill="#ffe9dc"/>
+  
+  <path d="M26 18 C31 10 57 10 62 18" stroke="#fdfdff" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <circle cx="27.5" cy="16.6" r="2.1" fill="#ffffff"/>
+  <circle cx="32.5" cy="13" r="2.4" fill="#ffffff"/>
+  <circle cx="38.5" cy="10.8" r="2.5" fill="#ffffff"/>
+  <circle cx="44" cy="10.2" r="2.5" fill="#ffffff"/>
+  <circle cx="49.5" cy="10.8" r="2.5" fill="#ffffff"/>
+  <circle cx="55.5" cy="13" r="2.4" fill="#ffffff"/>
+  <circle cx="60.5" cy="16.6" r="2.1" fill="#ffffff"/>
 
-  <!-- dress -->
-  <path d="M25 46 C30 43 46 43 51 46 L54 56 L22 56 Z" fill="url(#pv-dress)"/>
-  <path d="M26 46.5 C29 44.5 34 44.5 38 46 C42 44.5 47 44.5 50 46.5 L48 50 C44 48.5 41 48.5 38 49.5 C35 48.5 32 48.5 28 50 Z" fill="#fdfdff"/>
-  <path d="M31 49 C34 47.5 42 47.5 45 49 L48 56 L28 56 Z" fill="#f7f9ff"/>
-  <ellipse cx="38" cy="53.4" rx="2.7" ry="1.7" fill="#4d6bfe"/>
-  <path d="M40.5 52.4 C41.5 51.4 42.5 51 43.4 50.8 C43.2 52 43 53.2 43.4 54.2 C42.3 53.8 41.3 53.4 40.5 52.4 Z" fill="#4d6bfe"/>
-  <path d="M34.2 46 L38 47.3 L41.8 46 L41.2 48.6 L38 47.7 L34.8 48.6 Z" fill="#27347f"/>
-  <circle cx="38" cy="47.3" r="1.1" fill="#eef3ff"/>
+  
+  <path d="M44 17 C44.5 12 44.5 9 44 7.4" stroke="#2c46bf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M44 10 C40 10 35 8 31.5 3.5 C36 3 40.5 4.5 44 8 C47.5 4.5 52 3 56.5 3.5 C53 8 48 10 44 10 Z" fill="#2f49c8"/>
+  <path d="M36 5.4 C39 6.2 41.5 7.3 43.4 8.5" stroke="#8fb0ff" stroke-width=".8" fill="none" stroke-linecap="round" opacity=".8"/>
 
-  <!-- face -->
-  <ellipse cx="38" cy="27" rx="16" ry="15" fill="#ffe9dc"/>
+  
+  <path d="M39 45 L49 45 L50 51 L38 51 Z" fill="#ffe9dc"/>
+  <path d="M25 49 C30 46 58 46 63 49 L67 64 L21 64 Z" fill="url(#pv-dress)"/>
+  <path d="M29 49.5 C33 48 37 48.5 44 50 C51 48.5 55 48 59 49.5 L57 54 C52 52.5 48 52.5 44 53.5 C40 52.5 36 52.5 31 54 Z" fill="#fdfdff"/>
+  <path d="M34 52 C38 51 50 51 54 52 L57 64 L31 64 Z" fill="#f7f9ff"/>
+  <path d="M40.5 49.5 L44 50.8 L47.5 49.5 L47 51.8 L44 51 L41 51.8 Z" fill="#27347f"/>
+  <circle cx="44" cy="50.8" r="1" fill="#eef3ff"/>
 
-  <!-- hair bangs and side locks -->
-  <path d="M22 27 C21 16 28 8 38 8 C48 8 55 16 54 27 C51.5 24 50 23 48.5 26 C46.5 22 45 22 43.5 26 C41.5 22 40 22 38 26 C36 22 34.5 22 32.5 26 C31 22 29.5 22 27.5 26 C26 23 24.5 24 22 27 Z" fill="url(#pv-hair)"/>
-  <path d="M19 26 C20 36 18 43 14 49" stroke="#4a67ee" stroke-width="4.6" fill="none" stroke-linecap="round"/>
-  <path d="M57 26 C56 36 58 43 62 49" stroke="#4a67ee" stroke-width="4.6" fill="none" stroke-linecap="round"/>
-  <path d="M28 12 C31 9.5 35 8.5 39 8.5" stroke="#b8c9ff" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".85"/>
-  <path d="M46 10 C50 12 52 15 53 19" stroke="#8fa9ff" stroke-width="1" fill="none" stroke-linecap="round" opacity=".7"/>
+  
+  <ellipse cx="44" cy="31" rx="16.5" ry="15.5" fill="#ffe9dc"/>
 
-  <!-- ahoge -->
-  <path d="M39 8 C39 3.2 42.5 0.8 47.5 2 C44 2.5 42.5 4.7 42.5 8 Z" fill="#3c55d8"/>
+  
+  <path d="M27 31 C26 20 33 12 44 12 C55 12 62 20 61 31 C58 27 56 26 54 29 C52 25 50 25 48 29 C46 25 44 25 42 29 C40 25 38 25 36 29 C34 25 32 26 30 30 C29 27 28 28 27 31 Z" fill="url(#pv-hair)"/>
+  <path d="M26 30 C25 40 22 49 17 56" stroke="#3c64dc" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M62 30 C63 40 66 49 71 56" stroke="#3c64dc" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M33 16 C37 13 41 12 45 12" stroke="#b8d2ff" stroke-width="1.4" fill="none" stroke-linecap="round" opacity=".85"/>
+  <path d="M51 13 C56 15 59 19 61 24" stroke="#8fb0ff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".75"/>
 
-  <!-- maid headdress -->
-  <path d="M21 14 C26 6.5 50 6.5 55 14" stroke="#fdfdff" stroke-width="3.4" fill="none" stroke-linecap="round"/>
-  <circle cx="22" cy="12.6" r="2" fill="#ffffff"/>
-  <circle cx="27" cy="9.3" r="2.2" fill="#ffffff"/>
-  <circle cx="32.5" cy="7.3" r="2.3" fill="#ffffff"/>
-  <circle cx="38" cy="6.6" r="2.3" fill="#ffffff"/>
-  <circle cx="43.5" cy="7.3" r="2.3" fill="#ffffff"/>
-  <circle cx="49" cy="9.3" r="2.2" fill="#ffffff"/>
-  <circle cx="54" cy="12.6" r="2" fill="#ffffff"/>
-  <path d="M23 15 C29 9 47 9 53 15" stroke="#d8e2ff" stroke-width=".7" fill="none" stroke-linecap="round"/>
+  
+  <ellipse cx="36" cy="34" rx="4.4" ry="5.6" fill="#ffffff"/>
+  <ellipse cx="36" cy="34.3" rx="3.8" ry="5" fill="url(#pv-iris)"/>
+  <ellipse cx="36.3" cy="34.5" rx="1.8" ry="2.5" fill="#16225a"/>
+  <circle cx="34.7" cy="32.2" r="1.35" fill="#ffffff"/>
+  <circle cx="37.6" cy="36.4" r=".7" fill="#ffffff" opacity=".9"/>
+  <path d="M31.3 30.7 C33.2 28.6 38.8 28.6 40.7 30.7" stroke="#1c2458" stroke-width="1.7" fill="none" stroke-linecap="round"/>
 
-  <!-- eyes -->
-  <ellipse cx="31.5" cy="29.7" rx="4.1" ry="5.2" fill="#ffffff"/>
-  <ellipse cx="31.5" cy="30" rx="3.5" ry="4.6" fill="url(#pv-iris)"/>
-  <ellipse cx="31.8" cy="30.2" rx="1.7" ry="2.4" fill="#16225a"/>
-  <circle cx="30.3" cy="28" r="1.25" fill="#ffffff"/>
-  <circle cx="32.8" cy="32" r=".65" fill="#ffffff" opacity=".9"/>
-  <path d="M27.4 26.6 C29 24.7 34 24.7 35.7 26.6" stroke="#1c2458" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="52" cy="34" rx="4.4" ry="5.6" fill="#ffffff"/>
+  <ellipse cx="52" cy="34.3" rx="3.8" ry="5" fill="url(#pv-iris)"/>
+  <ellipse cx="51.7" cy="34.5" rx="1.8" ry="2.5" fill="#16225a"/>
+  <circle cx="50.9" cy="32.2" r="1.35" fill="#ffffff"/>
+  <circle cx="53.8" cy="36.4" r=".7" fill="#ffffff" opacity=".9"/>
+  <path d="M47.3 30.7 C49.2 28.6 54.8 28.6 56.7 30.7" stroke="#1c2458" stroke-width="1.7" fill="none" stroke-linecap="round"/>
 
-  <ellipse cx="44.5" cy="29.7" rx="4.1" ry="5.2" fill="#ffffff"/>
-  <ellipse cx="44.5" cy="30" rx="3.5" ry="4.6" fill="url(#pv-iris)"/>
-  <ellipse cx="44.2" cy="30.2" rx="1.7" ry="2.4" fill="#16225a"/>
-  <circle cx="43.1" cy="28" r="1.25" fill="#ffffff"/>
-  <circle cx="45.6" cy="32" r=".65" fill="#ffffff" opacity=".9"/>
-  <path d="M40.3 26.6 C42 24.7 47 24.7 48.6 26.6" stroke="#1c2458" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <ellipse cx="29" cy="41" rx="3.4" ry="2" fill="#ff9aac" opacity=".5"/>
+  <ellipse cx="59" cy="41" rx="3.4" ry="2" fill="#ff9aac" opacity=".5"/>
+  <circle cx="44" cy="38.6" r=".55" fill="#e6a48d" opacity=".8"/>
+  <path d="M40.5 41.8 Q44 45.6 47.5 41.8 Q44 43.2 40.5 41.8 Z" fill="#c45172"/>
+  <path d="M42.3 43.6 Q44 45.2 45.7 43.6" stroke="#ffa3b6" stroke-width="1" fill="none" stroke-linecap="round"/>
 
-  <!-- cheeks, nose, mouth -->
-  <ellipse cx="26.5" cy="36.4" rx="3.3" ry="1.9" fill="#ff9aac" opacity=".5"/>
-  <ellipse cx="49.5" cy="36.4" rx="3.3" ry="1.9" fill="#ff9aac" opacity=".5"/>
-  <circle cx="38" cy="34.2" r=".55" fill="#e6a48d" opacity=".8"/>
-  <path d="M34.7 37.1 Q38 40.6 41.3 37.1 Q38 38.4 34.7 37.1 Z" fill="#c45172"/>
-  <path d="M36.4 38.8 Q38 40.3 39.6 38.8" stroke="#ffa3b6" stroke-width="1" fill="none" stroke-linecap="round"/>
+  
+  <path d="M29 53 Q30 49 34 50.5 Q36 47 40.5 49.5 Q44 46.5 47.5 49.3 Q51 46.8 54.5 50 Q58 48 59.5 51.5 Q61 52 60 53 Z" fill="#ffffff" stroke="#d6dfed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M28 53 Q44 57 60 53 L56 62 Q44 65 32 62 Z" fill="#ffffff" stroke="#bdcee6" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="34" y="57" width="20" height="4" rx="2" fill="#a9c6f2"/>
+  <circle cx="27" cy="56.5" r="2.4" fill="#ffe9dc"/>
+  <circle cx="61" cy="56.5" r="2.4" fill="#ffe9dc"/>
 
   </g>
 
-  <path d="M226 204c-3.2-4.2-10-2.6-10 2.8 0 4.6 6.4 8 10 10.6 3.6-2.6 10-6 10-10.6 0-5.4-6.8-7-10-2.8z" fill="#f2766f"/>
+  <path d="M242 196c-3.2-4.2-10-2.6-10 2.8 0 4.6 6.4 8 10 10.6 3.6-2.6 10-6 10-10.6 0-5.4-6.8-7-10-2.8z" fill="#f2766f"/>
 
-  <path d="M238 252q24 6 48 0l-6 15q-18 4-36 0z" fill="#ffffff" stroke="#bdcee6" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M241 252q4-9 10-4 4-9 10-2 5-7 9 0 5-6 9 2 5-6 7 2 3-4 6 2z" fill="#ffffff" stroke="#bdcee6" stroke-width="1.5" stroke-linejoin="round"/>
-  <rect x="252" y="258" width="20" height="4" rx="2" fill="#a7c4f2"/>
+  <rect x="346" y="205" width="148" height="10" rx="5" fill="#c9d7e8"/>
+  <rect x="346" y="223" width="110" height="9" rx="4.5" fill="#dde5ef"/>
 
-  <rect x="326" y="205" width="150" height="10" rx="5" fill="#c9d7e8"/>
-  <rect x="326" y="223" width="112" height="9" rx="4.5" fill="#dde5ef"/>
+  <rect x="510" y="208" width="84" height="34" rx="17" fill="#ffffff" stroke="#c7d2e0" stroke-width="2"/>
+  <path d="M522 224h18l-3 8h-12z" fill="#eef4ff" stroke="#a9c1e4" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M524 224q2-5 4 0q2-5 4 0q2-5 4 0q2-4 4 0" fill="#ffffff" stroke="#c7d5ea" stroke-width="1" stroke-linejoin="round"/>
+  <rect x="549" y="222" width="30" height="8" rx="4" fill="#c6d6e9"/>
 
-  <rect x="494" y="208" width="86" height="34" rx="17" fill="#ffffff" stroke="#c7d2e0" stroke-width="2"/>
-  <path d="M506 224h18l-3 8h-12z" fill="#eef4ff" stroke="#a9c1e4" stroke-width="1.3" stroke-linejoin="round"/>
-  <path d="M508 224q2-5 4 0q2-5 4 0q2-5 4 0q2-4 4 0" fill="#ffffff" stroke="#c7d5ea" stroke-width="1" stroke-linejoin="round"/>
-  <rect x="533" y="222" width="32" height="8" rx="4" fill="#c6d6e9"/>
-
-  <circle cx="594" cy="196" r="3" fill="#b6cdea"/>
-  <circle cx="608" cy="186" r="4" fill="#c2d6ef"/>
+  <circle cx="604" cy="196" r="3" fill="#b6cdea"/>
+  <circle cx="616" cy="186" r="4" fill="#c2d6ef"/>
 </svg>
