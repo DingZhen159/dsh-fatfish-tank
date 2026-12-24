@@ -21,3 +21,15 @@
 
 The plugin's own code (Host plugin, Client logic, CSS, locale dictionaries) is licensed under
 the MIT License in `LICENSE`.
+
+## 大肥鱼 action animations
+
+- Source: [luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet) (repository code MIT),
+  files `assets/thumb/clicks/happy_hop.webm`, `assets/thumb/food/eating_rice.webm`,
+  `assets/thumb/work/coding.webm` (commit `f3b964f1e37c10cb9749b9b9ec1ac804f1927b2e`).
+  They correspond to `点击回应-开心跃动`, `吃白饭`, `写代码` in
+  [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet); the character and
+  animation assets are used under CC BY-NC-SA 4.0.
+- Modifications in this plugin: the three transparent WebM clips are embedded as base64 data
+  URIs inside `client.js` and played for click / feed / agent-working actions; unmodified
+  copies are kept in `assets/animations/`. These adaptations are shared under CC BY-NC-SA 4.0.

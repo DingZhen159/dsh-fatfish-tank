@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fat fish tank",
-    "description": "Adds a blue-haired whale-girl version of the community 'Fat Fish' under the composer: dark-blue wavy hair, a looped ahoge, white frilly maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. She speeds up and bubbles while the agent works, pauses when waiting for you, and cruises when idle. Click the tank for a quip; Feed records today's rice-bowl count in this browser's localStorage and makes her rounder. Poke her seven times in a row for a small surprise. No network requests; the count never leaves this browser. The character is a community-created Dafeiyu / whale-girl (CC BY-NC-SA 4.0, unofficial); the front sprite is from RYANFFY/deepseek-dafeiyu-pet.",
+    "description": "Adds a blue-haired whale-girl version of the community 'Fat Fish' under the composer: dark-blue wavy hair, a looped ahoge, white frilly maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. Click her to hop happily and show a quip; Feed plays an eating-rice clip, records today's rice-bowl count in this browser's localStorage and grows her; while the agent runs she types code in the tank, pauses when waiting for you, and cruises when idle; poke her seven times in a row for a golden surprise. No network requests. The character is a community-created Dafeiyu / whale-girl (CC BY-NC-SA 4.0, unofficial); the front sprite is from RYANFFY/deepseek-dafeiyu-pet and action clips are from luweiyabo/dsh-whale-pet.",
     "detail": "docs/DETAIL.md"
   }
 }

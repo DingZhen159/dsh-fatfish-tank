@@ -9,10 +9,11 @@
 ## 它做什么
 
 - **跟着状态动**
-  - Agent 正在干活 → 加速游动、冒更多泡泡，文字变成「大肥鱼在加班」
+  - Agent 正在干活 → 在缸里敲代码（透明 WebM 动作），文字变成「大肥鱼在加班」
   - 有交互等你回话 → 停在原地，文字变成「大肥鱼在等你」
-  - 空闲 → 慢悠悠摸鱼
-- **可交互**：点鱼缸任意位置 → 爱心 + 随机碎碎念；点「投喂」→ 今日投喂次数 +1，鱼稍微长胖一点。
+  - 空闲 → 慢慢游动、摸鱼
+- **真动作**：点它会开心跳一下，点「投喂」会播放吃白饭动画；动作素材来自 [luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet) 的透明 WebM。
+- **可交互**：点鱼缸任意位置 → 爱心 + 开心跳 + 随机碎碎念；点「投喂」→ 吃白饭 + 今日投喂次数 +1，鱼稍微长胖一点。
 - **大肥鱼本鱼**：社区共创的深蓝长卷发、白围裙和蓝蝴蝶结的鲸鱼娘；摸一摸会冒出一句「我就是那条蓝色大肥鱼」之类的碎碎念。
 - **成长称号**：0–3 次「小肥鱼」，4–9 次「圆滚滚」，10 次起「大肥鱼本鱼」；升阶时鱼会播报。
 - **彩蛋**：连续快速戳 7 下（每次间隔小于约 1.3 秒）→ 金色传说。
@@ -55,6 +56,7 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 ├─ locale/en.json       # 英文标题与说明
 ├─ docs/                # 详情页文档与 640×300 预览图
 ├─ assets/              # dafeiyu-front.png：社区大肥鱼正面立绘
+├─ assets/animations/    # happy_hop / eating_rice / coding 透明 WebM 动作
 ├─ icon.png             # 插件图标（立绘头部裁切）
 └─ THIRD_PARTY_NOTICES.md # 素材来源与授权
 ```
@@ -63,8 +65,8 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 
 **dsh-fatfish-tank** is a client plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that puts a chubby Q-style "Fat Fish" (Dafeiyu) in the composer dock. The front sprite comes from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet): dark-blue wavy hair, a looped ahoge, a white frilled maid headdress, blue side bows, whale-fin ears, a whale tail, and a navy maid dress with a white apron and a little blue whale emblem. Dafeiyu / whale-girl is a community-created character under CC BY-NC-SA 4.0, not official DeepSeek material.
 
-- Speeds up and bubbles while the agent is working, pauses when the session is waiting on you, and cruises when idle.
-- Click the tank to pet the fish and get a random quip; **Feed** increases today's count in `localStorage` and grows the fish a little.
+- While the agent works, she sits in the tank typing code (a transparent WebM clip); she pauses when the session is waiting on you and cruises when idle.
+- Click the tank to make her hop happily and get a random quip; **Feed** plays an eating-rice clip, increases today's count in `localStorage` and grows her a little.
 - Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
 
 Install by picking the repo directory under **Settings → Plugins → Add plugin**, or from the CLI:
@@ -80,6 +82,7 @@ No network requests. The feeding count stays in this browser under `dsh-fatfish-
 - **代码 / Code** — MIT, see [LICENSE](LICENSE).
 - **角色 / Character** — 大肥鱼 / Dafeiyu / 鲸鱼娘 is a community-created character under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (attribution, non-commercial, share-alike). Not an official DeepSeek character. See the authorization note in [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet).
 - **立绘 / Sprite** — [`sprites/正面_306.png`](https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/729164b077db53cd73924c9fce3ade0eb8ecbdb8/sprites/%E6%AD%A3%E9%9D%A2_306.png) from [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) (repo code MIT; character art CC BY-NC-SA 4.0). Changes here: scaled to 50px tall and embedded as a base64 PNG in `client.js`; head-cropped `icon.png`; placed in the `docs/preview.svg` illustration. These adaptations are shared under CC BY-NC-SA 4.0.
+- **动作 / Action clips** — `happy_hop.webm`, `eating_rice.webm`, `coding.webm` from [luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet) (repo code MIT; character art CC BY-NC-SA 4.0); they correspond to `点击回应-开心跃动`, `吃白饭`, `写代码` in [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet). Changes here: embedded as base64 WebM data URIs in `client.js`; used for click / feed / agent-working actions; originals kept in `assets/animations/`. Shared under CC BY-NC-SA 4.0.
 - **参考 / Reference** — [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl).
 - **非商业 / Non-commercial** — Do not sell this plugin or its character assets; do not use them commercially.
 

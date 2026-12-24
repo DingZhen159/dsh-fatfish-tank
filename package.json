@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-fatfish-tank",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "type": "module",
-  "description": "在输入框下方养一条蓝发鲸鱼娘风格的 Q 版「大肥鱼」：深蓝长卷发、白色女仆头饰、蓝蝴蝶结、鲸鱼鳍耳和鲸尾，会跟着会话状态游动，可摸可喂，连戳七下有彩蛋。",
+  "description": "在输入框下方养一条蓝发鲸鱼娘风格的 Q 版「大肥鱼」：点它会开心跳、投喂会吃白饭、Agent 加班时会敲代码；可摸可喂，连戳七下有彩蛋。",
   "license": "MIT",
   "author": "DingZhen159",
   "keywords": [
