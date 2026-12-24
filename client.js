@@ -133,7 +133,7 @@ window.__ModuleLoader__.load({
   display: flex;
   align-items: center;
   gap: 8px;
-  max-width: 100%;
+  flex: none;
   min-width: 0;
   height: 54px;
   color: var(--dsw-alias-label-secondary);
@@ -153,17 +153,27 @@ window.__ModuleLoader__.load({
   background: transparent;
 }
 .dsh-ft-text {
-  display: -webkit-box;
-  flex: 0 1 118px;
-  min-width: 48px;
+  display: flex;
+  align-items: center;
+  flex: 0 0 132px;
+  width: 132px;
+  min-width: 132px;
+  height: 30px;
   max-height: 30px;
+  overflow: hidden;
+  color: var(--dsw-alias-label-secondary);
+  font-size: 12px;
+  line-height: 14px;
+  background: transparent;
+  border: 0;
+}
+.dsh-ft-text-inner {
+  display: -webkit-box;
+  max-height: 28px;
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   line-clamp: 2;
-  color: var(--dsw-alias-label-secondary);
-  font-size: 12px;
-  line-height: 14px;
   word-break: break-word;
 }
 .dsh-ft-root[data-mood='work'] .dsh-ft-text { color: var(--dsw-alias-label-primary); }
@@ -301,7 +311,10 @@ window.__ModuleLoader__.load({
   flex: none;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
+  box-sizing: border-box;
+  width: 78px;
   height: 26px;
   padding: 0 8px;
   border: 1px solid var(--dsw-alias-border-l1);
@@ -604,7 +617,7 @@ window.__ModuleLoader__.load({
           h(
             'span',
             { className: 'dsh-ft-text', role: 'status', title: labelText },
-            labelText,
+            h('span', { className: 'dsh-ft-text-inner' }, labelText),
           ),
           h(
             'button',
