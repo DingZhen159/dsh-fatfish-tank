@@ -32,10 +32,10 @@
 
 Release 只附一个安装包和校验文件（最新版本见 [Releases](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest)）：
 
-- `dsh-fatfish-tank-1.8.0.tgz`：npm 包格式，可以直接用 CLI 从 URL 安装：
+- `dsh-fatfish-tank-1.8.2.tgz`：npm 包格式，可以直接用 CLI 从 URL 安装：
 
   ```powershell
-  dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.8.0/dsh-fatfish-tank-1.8.0.tgz"
+  dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.8.2/dsh-fatfish-tank-1.8.2.tgz"
   ```
 
 - `SHA256SUMS.txt`：安装包的 SHA-256 校验值。
@@ -91,10 +91,10 @@ dsh plugin --profile desktop add "https://codeload.github.com/DingZhen159/dsh-fa
 - Videos pause while the page is hidden; browsers without transparent WebM (for example Safari) fall back to the static sprite.
 - Poke it 7 times quickly for a golden easter egg. Chinese / English UI, theme tokens, reduced-motion support.
 
-The single install package for `v1.8.0`, `dsh-fatfish-tank-1.8.0.tgz`, is attached to the [GitHub Release](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest):
+The single install package for `v1.8.2`, `dsh-fatfish-tank-1.8.2.tgz`, is attached to the [GitHub Release](https://github.com/DingZhen159/dsh-fatfish-tank/releases/latest):
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.8.0/dsh-fatfish-tank-1.8.0.tgz"
+dsh plugin --profile desktop add "https://github.com/DingZhen159/dsh-fatfish-tank/releases/download/v1.8.2/dsh-fatfish-tank-1.8.2.tgz"
 ```
 
 The release also includes `SHA256SUMS.txt`. For GUI installation, use the repository ZIP or the release's auto-generated `Source code (zip)`, extract it, then pick the directory under **Settings → Plugins → Add plugin**; this avoids keeping a second uploaded zip asset.

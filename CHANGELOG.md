@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.2 — 2026-12-25
+
+- 修复右键菜单出现在窗口右下角而不是大肥鱼旁边：DSH 输入框所在的 `.composerSeat` 带 `will-change: transform`，会让其中 `position: fixed` 的菜单相对输入框区域定位。菜单改用 `react-dom` 的 `createPortal` 渲染到 `document.body`。
+- 菜单改为以鱼按钮的 `getBoundingClientRect()` 为锚点：对齐鱼的水平中心，优先显示在鱼上方，空间不足时显示在下方，并限制在视口内；窗口缩放或页面滚动时自动收起。
+
 ## 1.8.1 — 2026-12-24
 
 - 插件显示名改为 **大肥鱼小窝 / Dafeiyu Nook**（`locale` 的 `meta.title`、README、`client.js` 头部注释）；技术包名 `@local/dsh-fatfish-tank` 与仓库名 `dsh-fatfish-tank` 保持不变，避免破坏已安装环境。

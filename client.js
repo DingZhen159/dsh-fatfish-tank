@@ -12,6 +12,7 @@ window.__ModuleLoader__.load({
   id: '@local/dsh-fatfish-tank',
   factory(require) {
     const React = require('react')
+    const { createPortal } = require('react-dom')
     const h = React.createElement
     const { Fragment } = React
     const { useEffect, useRef, useState } = React
@@ -640,11 +641,16 @@ window.__ModuleLoader__.load({
         const onKey = (event) => {
           if (event.key === 'Escape') setMenu(null)
         }
+        const onViewportChange = () => setMenu(null)
         window.addEventListener('pointerdown', onPointer, true)
         window.addEventListener('keydown', onKey)
+        window.addEventListener('resize', onViewportChange)
+        window.addEventListener('scroll', onViewportChange, true)
         return () => {
           window.removeEventListener('pointerdown', onPointer, true)
           window.removeEventListener('keydown', onKey)
+          window.removeEventListener('resize', onViewportChange)
+          window.removeEventListener('scroll', onViewportChange, true)
         }
       }, [menu])
 
@@ -752,9 +758,28 @@ window.__ModuleLoader__.load({
         event.preventDefault()
         event.stopPropagation()
         if (typeof window === 'undefined') return
-        const x = Math.min(event.clientX, window.innerWidth - 164)
-        const y = Math.min(event.clientY, window.innerHeight - 128)
-        setMenu({ x: Math.max(8, x), y: Math.max(8, y) })
+        // The composer seat uses will-change: transform, so a fixed menu rendered
+        // inside this subtree would be positioned against that seat instead of
+        // the viewport. Anchor the menu to the fish and render it through a portal.
+        const menuWidth = 160
+        const menuHeight = 96
+        const gap = 8
+        const rect = event.currentTarget && typeof event.currentTarget.getBoundingClientRect === 'function'
+          ? event.currentTarget.getBoundingClientRect()
+          : null
+        if (rect === null) {
+          setMenu({
+            x: Math.max(8, Math.min(event.clientX, window.innerWidth - menuWidth - 8)),
+            y: Math.max(8, Math.min(event.clientY, window.innerHeight - menuHeight - 8)),
+          })
+          return
+        }
+        const maxX = Math.max(8, window.innerWidth - menuWidth - 8)
+        const x = Math.max(8, Math.min(rect.left + rect.width / 2 - menuWidth / 2, maxX))
+        let y = rect.top - menuHeight - gap
+        if (y < 8) y = rect.bottom + gap
+        const maxY = Math.max(8, window.innerHeight - menuHeight - 8)
+        setMenu({ x, y: Math.max(8, Math.min(y, maxY)) })
       }
 
       const moodLabel = t(`mood.${mood}`)
@@ -891,25 +916,28 @@ window.__ModuleLoader__.load({
             count > 0 ? h('span', { className: 'dsh-ft-badge', 'aria-hidden': 'true' }, count) : null,
           ),
         ),
-        menu !== null ? h(
-          'div',
-          {
-            className: 'dsh-ft-menu',
-            role: 'menu',
-            'aria-label': t('menu.title'),
-            style: { left: `${menu.x}px`, top: `${menu.y}px` },
-          },
-          h('div', { className: 'dsh-ft-menu-title' }, t('menu.title')),
-          h('button', {
-            type: 'button',
-            role: 'menuitem',
-            onClick: toggleQuiet,
-          }, quiet ? t('menu.unquiet') : t('menu.quiet')),
-          h('button', {
-            type: 'button',
-            role: 'menuitem',
-            onClick: resetFeed,
-          }, t('menu.reset')),
+        menu !== null && typeof document !== 'undefined' ? createPortal(
+          h(
+            'div',
+            {
+              className: 'dsh-ft-menu',
+              role: 'menu',
+              'aria-label': t('menu.title'),
+              style: { left: `${menu.x}px`, top: `${menu.y}px` },
+            },
+            h('div', { className: 'dsh-ft-menu-title' }, t('menu.title')),
+            h('button', {
+              type: 'button',
+              role: 'menuitem',
+              onClick: toggleQuiet,
+            }, quiet ? t('menu.unquiet') : t('menu.quiet')),
+            h('button', {
+              type: 'button',
+              role: 'menuitem',
+              onClick: resetFeed,
+            }, t('menu.reset')),
+          ),
+          document.body,
         ) : null,
       )
     }

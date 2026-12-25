@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-fatfish-tank",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "private": true,
   "type": "module",
   "description": "在输入框下方养一条蓝发鲸鱼娘风格的 Q 版「大肥鱼」：点它会开心跳、投喂会吃白饭、Agent 加班时会敲代码，空闲会打盹；右键可安静一小时或重置投喂，连戳七下有彩蛋。",
